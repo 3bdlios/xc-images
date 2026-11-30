@@ -19038,14 +19038,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: xc-boot-files-dev
-Version: 1.0-r0
-Recommends: util-linux-blkid-dev, xc-boot-files (= 1.0-r0)
+Version: 1.0-r1
+Recommends: util-linux-blkid-dev, xc-boot-files (= 1.0-r1)
 Section: devel
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 171a7712579b2a8f92854ea730afce65
+MD5Sum: 1036a03e6d80fd3f65566f01aff5ae7e
 Size: 724
-Filename: xc-boot-files-dev_1.0-r0_xcyber.ipk
+Filename: xc-boot-files-dev_1.0-r1_xcyber.ipk
 Source: xc-boot-files_1.0.bb
 Description: XC boot menu and USB recovery, copied to the boot drive on update - Development files
 OE: xc-boot-files
@@ -19054,14 +19054,14 @@ License: GPL-3.0-only
 Priority: optional
 
 Package: xc-boot-files
-Version: 1.0-r0
+Version: 1.0-r1
 Depends: util-linux-blkid
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 5121c17ce3a81409037948a907f0eac5
-Size: 25209672
-Filename: xc-boot-files_1.0-r0_xcyber.ipk
+MD5Sum: 798cf8bbe30bf92cb9429ff2f95fcf28
+Size: 25213852
+Filename: xc-boot-files_1.0-r1_xcyber.ipk
 Source: xc-boot-files_1.0.bb
 Description: XC boot menu and USB recovery, copied to the boot drive on update
 OE: xc-boot-files
