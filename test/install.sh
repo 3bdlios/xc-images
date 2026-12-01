@@ -7,6 +7,6 @@ cd /tmp
 for p in xc-system_1.0-r3_xcyber.ipk xc-boot-files_1.0-r3_xcyber.ipk; do
 	wget -q -O "$p" "$U/$p"
 done
-opkg install /tmp/xc-system_1.0-r3_xcyber.ipk /tmp/xc-boot-files_1.0-r3_xcyber.ipk
+opkg install --force-reinstall /tmp/xc-system_1.0-r3_xcyber.ipk /tmp/xc-boot-files_1.0-r3_xcyber.ipk
 rm -f /tmp/xc-system_1.0-r3_xcyber.ipk /tmp/xc-boot-files_1.0-r3_xcyber.ipk
 echo "XC test update installed. Restart the GUI (Standby > Restart GUI)."
