@@ -19627,14 +19627,14 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: xc-system-dev
-Version: 1.0-r1
-Recommends: python3-core-dev, python3-ctypes-dev, python3-json-dev, xc-system (= 1.0-r1)
+Version: 1.0-r2
+Recommends: python3-core-dev, python3-ctypes-dev, python3-json-dev, xc-system (= 1.0-r2)
 Section: devel
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 78223a4230206c7d78c334a1458fb962
+MD5Sum: 0e52a188a31dc5bc92729836521f7918
 Size: 674
-Filename: xc-system-dev_1.0-r1_xcyber.ipk
+Filename: xc-system-dev_1.0-r2_xcyber.ipk
 Source: xc-system_1.0.bb
 Description: XCONN X-CYBER system fixes: reboot to the boot drive, plugin audio on HDMI - Development files
 OE: xc-system
@@ -19643,14 +19643,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: xc-system
-Version: 1.0-r1
+Version: 1.0-r2
 Depends: python3-core, python3-ctypes, python3-json
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 8efadeddaa5cd04691132f6a5f29aeca
-Size: 2100
-Filename: xc-system_1.0-r1_xcyber.ipk
+MD5Sum: 1068e90891b4fad200698e17011e58f9
+Size: 2516
+Filename: xc-system_1.0-r2_xcyber.ipk
 Source: xc-system_1.0.bb
 Description: XCONN X-CYBER system fixes: reboot to the boot drive, plugin audio on HDMI
 OE: xc-system
