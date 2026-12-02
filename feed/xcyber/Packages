@@ -2310,32 +2310,32 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: gstreamer1.0-plugin-dvbmediasink-dev
-Version: 1.0+git269+146a09a0+146a09a503-r1
-Recommends: glib-2.0-dev, glibc-dev, gstreamer1.0-dev, gstreamer1.0-plugin-dvbmediasink (= 1.0+git269+146a09a0+146a09a503-r1), gstreamer1.0-plugins-base-dev, libdca-dev
+Version: 1.0+git269+146a09a0+146a09a503-r1.xc1
+Recommends: glib-2.0-dev, glibc-dev, gstreamer1.0-dev, gstreamer1.0-plugin-dvbmediasink (= 1.0+git269+146a09a0+146a09a503-r1.xc1), gstreamer1.0-plugins-base-dev, libdca-dev
 Section: devel
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 9a5658d3f2e2a5a4505b075e691c9e77
-Size: 670
-Filename: gstreamer1.0-plugin-dvbmediasink-dev_1.0+git269+146a09a0+146a09a503-r1_xcyber.ipk
+MD5Sum: e020bb3b5f522cfefdca66a2c90595f7
+Size: 674
+Filename: gstreamer1.0-plugin-dvbmediasink-dev_1.0+git269+146a09a0+146a09a503-r1.xc1_xcyber.ipk
 Source: gstreamer1.0-plugin-dvbmediasink.bb
-Description: gstreamer1.0-plugin-dvbmediasink version 1.0+git-r1 - Development files
+Description: gstreamer1.0-plugin-dvbmediasink version 1.0+git-r1.xc1 - Development files
 OE: gstreamer1.0-plugin-dvbmediasink
 HomePage: https://www.opena.tv
 License: GPL-2.0-only
 Priority: optional
 
 Package: gstreamer1.0-plugin-dvbmediasink
-Version: 1.0+git269+146a09a0+146a09a503-r1
+Version: 1.0+git269+146a09a0+146a09a503-r1.xc1
 Depends: gstreamer1.0 (>= 1.28.8), libc6 (>= 2.44+git0+34106fee69), libglib-2.0-0 (>= 2.90.0)
 Section: multimedia
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 325b49c7dfd58cabab96ffb00862ac5b
-Size: 98756
-Filename: gstreamer1.0-plugin-dvbmediasink_1.0+git269+146a09a0+146a09a503-r1_xcyber.ipk
+MD5Sum: a5fb14dbd98ae1a7155d745c9f112e79
+Size: 104670
+Filename: gstreamer1.0-plugin-dvbmediasink_1.0+git269+146a09a0+146a09a503-r1.xc1_xcyber.ipk
 Source: gstreamer1.0-plugin-dvbmediasink.bb
-Description: gstreamer1.0-plugin-dvbmediasink version 1.0+git-r1
+Description: gstreamer1.0-plugin-dvbmediasink version 1.0+git-r1.xc1
 OE: gstreamer1.0-plugin-dvbmediasink
 HomePage: https://www.opena.tv
 License: GPL-2.0-only
