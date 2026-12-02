@@ -252,15 +252,15 @@ License: GPL-2.0-or-later
 Priority: required
 
 Package: enigma2-dev
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2, libsigc++-3-dev
-Recommends: aio-grab-dev, alsa-conf-dev, alsa-lib-dev, avahi-dev, curl-dev, dvd+rw-tools-dev, dvdauthor-dev, enigma2 (= 8.0.1+git36325+01a120d0+01a120d84f-r1), enigma2-fonts-dev, enigma2-plugin-font-wqy-microhei-dev, enigma2-plugin-skins-metrix-atv-dev, ethtool-dev, ffmpeg-dev, font-valis-enigma-dev, freetype-dev, fribidi-dev, genisoimage-dev, giflib-dev, glib-2.0-dev, glibc-dev, glibc-gconv-cp1250-dev, glibc-gconv-iso8859-15-dev, gstreamer1.0-dev, gstreamer1.0-plugins-base-dev, harfbuzz-dev, iw-dev, jpeg-dev, libavahi-client-dev, libavahi-common-dev, libbluray-dev, libcrypto-dev, libcurl-dev, libdreamdvd-dev, libdvbsi++-dev, libgcc-dev, libgomp-dev, libgstpbutils-1.0-dev, libgstvideo-1.0-dev, libjpeg-turbo-dev, libmad-dev, libpng-dev, libpython3-dev, libsigc++-3-dev, libssl-dev, libstdc++-dev, libswscale-dev, libtuxtxt-dev, libudfread-dev, libwebp-dev, libxcrypt-dev, libxml2-dev, libxmlccwrap-dev, mjpegtools-dev, oe-alliance-branding-dev, openatv-autorestore-dev, openssl-dev, python3-asyncio-dev, python3-codecs-dev, python3-core-dev, python3-crypt-dev, python3-dev, python3-email-dev, python3-fcntl-dev, python3-image-dev, python3-mime-dev, python3-mmap-dev, python3-netclient-dev, python3-netifaces-dev, python3-netserver-dev, python3-pickle-dev, python3-pillow-dev, python3-process-dev, python3-puremagic-dev, python3-pyopenssl-dev, python3-pyusb-dev, python3-shell-dev, python3-six-dev, python3-threading-dev, python3-treq-dev, python3-twisted-core-dev, python3-twisted-dev, python3-twisted-web-dev, python3-wifi-dev, python3-xml-dev, python3-youtube-dl-dev, python3-yt-dlp-dev, python3-zopeinterface-dev, replex-dev, socketdaemon-dev, streamlink-dev, tuxtxt-enigma2-dev, wireless-tools-dev, wpa-supplicant-dev, xc-dreamaudiod-dev, xc-hdmimode-dev, xc-mosaic-dev, xc-transcode-dev
+Recommends: aio-grab-dev, alsa-conf-dev, alsa-lib-dev, avahi-dev, curl-dev, dvd+rw-tools-dev, dvdauthor-dev, enigma2 (= 8.0.1+git36339+adf5f470+adf5f47734-r1), enigma2-fonts-dev, enigma2-plugin-font-wqy-microhei-dev, enigma2-plugin-skins-metrix-atv-dev, ethtool-dev, ffmpeg-dev, font-valis-enigma-dev, freetype-dev, fribidi-dev, genisoimage-dev, giflib-dev, glib-2.0-dev, glibc-dev, glibc-gconv-cp1250-dev, glibc-gconv-iso8859-15-dev, gstreamer1.0-dev, gstreamer1.0-plugins-base-dev, harfbuzz-dev, iw-dev, jpeg-dev, libavahi-client-dev, libavahi-common-dev, libbluray-dev, libcrypto-dev, libcurl-dev, libdreamdvd-dev, libdvbsi++-dev, libgcc-dev, libgomp-dev, libgstpbutils-1.0-dev, libgstvideo-1.0-dev, libjpeg-turbo-dev, libmad-dev, libpng-dev, libpython3-dev, libsigc++-3-dev, libssl-dev, libstdc++-dev, libswscale-dev, libtuxtxt-dev, libudfread-dev, libwebp-dev, libxcrypt-dev, libxml2-dev, libxmlccwrap-dev, mjpegtools-dev, oe-alliance-branding-dev, openatv-autorestore-dev, openssl-dev, python3-asyncio-dev, python3-codecs-dev, python3-core-dev, python3-crypt-dev, python3-dev, python3-email-dev, python3-fcntl-dev, python3-image-dev, python3-mime-dev, python3-mmap-dev, python3-netclient-dev, python3-netifaces-dev, python3-netserver-dev, python3-pickle-dev, python3-pillow-dev, python3-process-dev, python3-puremagic-dev, python3-pyopenssl-dev, python3-pyusb-dev, python3-shell-dev, python3-six-dev, python3-threading-dev, python3-treq-dev, python3-twisted-core-dev, python3-twisted-dev, python3-twisted-web-dev, python3-wifi-dev, python3-xml-dev, python3-youtube-dl-dev, python3-yt-dlp-dev, python3-zopeinterface-dev, replex-dev, socketdaemon-dev, streamlink-dev, tuxtxt-enigma2-dev, wireless-tools-dev, wpa-supplicant-dev, xc-dreamaudiod-dev, xc-hdmimode-dev, xc-mosaic-dev, xc-transcode-dev
 Section: devel
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 5d886cdde34c533b2ad9916faa257dea
-Size: 248054
-Filename: enigma2-dev_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: a8be99d67a9e6d0d215741a6d50d1292
+Size: 248128
+Filename: enigma2-dev_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: Enigma2 is an experimental, but useful framebuffer-based frontend for DVB functions - Development files
 OE: enigma2
@@ -284,13 +284,13 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-fonts
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 20d1058d1a6bfc33ec3f5a9e52726df2
-Size: 1150036
-Filename: enigma2-fonts_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 4083ccc122cfff2e77cf34c0a97ba4e9
+Size: 1150032
+Filename: enigma2-fonts_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: Enigma2 is an experimental, but useful framebuffer-based frontend for DVB functions
 OE: enigma2
@@ -299,14 +299,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-ar
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: e95edcadc7892e415365f32c0cb576bc
+MD5Sum: 32201094ba09bcab79c20da1da79126d
 Size: 106946
-Filename: enigma2-locale-ar_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-ar_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: ar
 OE: enigma2
@@ -315,14 +315,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-bg
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 42ed5a60ce5910c73a8887d7f26172d0
-Size: 155480
-Filename: enigma2-locale-bg_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 5e9c934f9526645f796fa12f002d4556
+Size: 155482
+Filename: enigma2-locale-bg_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: bg
 OE: enigma2
@@ -331,14 +331,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-ca
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: ca8b8f6a7b34a8c80f4884e877ffe5f5
+MD5Sum: 07ea93bfe819709d5df8cb3866e5eb7d
 Size: 162712
-Filename: enigma2-locale-ca_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-ca_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: ca
 OE: enigma2
@@ -347,14 +347,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-cs
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 047c8e3876968c44a4ab7edf01590c86
+MD5Sum: f8d27f50d4c9f2930aac854eccd9b392
 Size: 264278
-Filename: enigma2-locale-cs_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-cs_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: cs
 OE: enigma2
@@ -363,14 +363,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-da
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 609905a2c452da769e5b832081a0d084
-Size: 131600
-Filename: enigma2-locale-da_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: d98652e9c0e41b2ecd0810b2e742bf23
+Size: 131602
+Filename: enigma2-locale-da_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: da
 OE: enigma2
@@ -379,14 +379,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-de
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 911b60ac35e38378deff426915a498d1
-Size: 256028
-Filename: enigma2-locale-de_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 856a971f126f763355f532bfa71d8dea
+Size: 256030
+Filename: enigma2-locale-de_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: de
 OE: enigma2
@@ -395,14 +395,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-el
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 554af7fb7c21aa14d3936f528789c186
+MD5Sum: 72f9280171ec9c105c5139754aa8acaf
 Size: 294838
-Filename: enigma2-locale-el_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-el_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: el
 OE: enigma2
@@ -411,14 +411,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-en-au
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 3fce67ff363a58efb02c55e5e25d416c
-Size: 4490
-Filename: enigma2-locale-en-au_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: db107817dd5722a98c2d99722dc23511
+Size: 4492
+Filename: enigma2-locale-en-au_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: en-au
 OE: enigma2
@@ -427,14 +427,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-en-gb
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: d408c4a81d8b1257c3ca4724dfe75459
-Size: 3752
-Filename: enigma2-locale-en-gb_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 92de4d4cf623d30d0ba241d3c36bdeb2
+Size: 3754
+Filename: enigma2-locale-en-gb_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: en-gb
 OE: enigma2
@@ -443,14 +443,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-en
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: c41041704e3e66751b8c3e2247819114
+MD5Sum: 694672792c0c7868bf1c537b0f628128
 Size: 1024
-Filename: enigma2-locale-en_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-en_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: en
 OE: enigma2
@@ -459,14 +459,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-es
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 2b268b8e864c29a6025a08fe8834d954
+MD5Sum: 0b4dfb6be17bbe955fae00de9cac6e3d
 Size: 222104
-Filename: enigma2-locale-es_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-es_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: es
 OE: enigma2
@@ -475,14 +475,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-et
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 94a503d1b66f0c9c7ce476174f3f8e5a
+MD5Sum: 92aabc1a63d637f55d59ee7d7be605c7
 Size: 117986
-Filename: enigma2-locale-et_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-et_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: et
 OE: enigma2
@@ -491,14 +491,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-fa
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 155a80cebf9a994d7e686890bc509e39
-Size: 29066
-Filename: enigma2-locale-fa_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: ed91b8f5a376e8687e00649be2061520
+Size: 29068
+Filename: enigma2-locale-fa_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: fa
 OE: enigma2
@@ -507,14 +507,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-fi
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: da24938801f9b9e02bccd245b390e266
-Size: 233420
-Filename: enigma2-locale-fi_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 54a24388ca2099c4b3af8c0da302ed0b
+Size: 233424
+Filename: enigma2-locale-fi_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: fi
 OE: enigma2
@@ -523,14 +523,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-fr
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: bc41b2cb1c7d4211517603cd3ccb6f00
-Size: 154882
-Filename: enigma2-locale-fr_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 1def23c51edaed0cb716a3108e9e6891
+Size: 154884
+Filename: enigma2-locale-fr_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: fr
 OE: enigma2
@@ -539,14 +539,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-fy
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 9ee59d6c21bd80959b85744f5cbeba23
-Size: 18322
-Filename: enigma2-locale-fy_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 4b91332a6fd4d9947263bcd54f767f59
+Size: 18326
+Filename: enigma2-locale-fy_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: fy
 OE: enigma2
@@ -555,14 +555,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-he
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 99e3196ab620e35cde1148b2edbc2bac
-Size: 18048
-Filename: enigma2-locale-he_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 7e95ae49414bd2789d355457e0a3f832
+Size: 18050
+Filename: enigma2-locale-he_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: he
 OE: enigma2
@@ -571,14 +571,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-hr
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 1ca616ef8fe7a19bd077b7d528336081
-Size: 260226
-Filename: enigma2-locale-hr_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 23491363af0d62e9f6018691c5bde115
+Size: 260228
+Filename: enigma2-locale-hr_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: hr
 OE: enigma2
@@ -587,14 +587,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-hu
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: df695d6b061efe92caab319f1615f116
-Size: 138296
-Filename: enigma2-locale-hu_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 29f9c67d28a72ef2e7cf19fff003aefe
+Size: 138298
+Filename: enigma2-locale-hu_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: hu
 OE: enigma2
@@ -603,14 +603,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-id
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: df2f6a35945f0534cf275d09d5a966a1
-Size: 77666
-Filename: enigma2-locale-id_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 3243b58907db2d5a00bacdf8339a384b
+Size: 77668
+Filename: enigma2-locale-id_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: id
 OE: enigma2
@@ -619,14 +619,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-is
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: ea58f20854e2579681db694be1115267
-Size: 23676
-Filename: enigma2-locale-is_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 23a9102200fda4d556d5a7121eff2abc
+Size: 23678
+Filename: enigma2-locale-is_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: is
 OE: enigma2
@@ -635,14 +635,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-it
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: de0a326f07a3d541bd486f28468bf998
+MD5Sum: fed4932813d1a1eb5dbd6f09c076179f
 Size: 255876
-Filename: enigma2-locale-it_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-it_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: it
 OE: enigma2
@@ -651,14 +651,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-ku
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 1bc7bf64c8258148de37778197de9e49
-Size: 30778
-Filename: enigma2-locale-ku_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 3b1e6510a7001040d4ae89e894949850
+Size: 30780
+Filename: enigma2-locale-ku_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: ku
 OE: enigma2
@@ -667,14 +667,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-lt
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: e111ae07fc103642af0e479a9448cbfc
+MD5Sum: e2a9d051838b02677aa4af4d5480cd80
 Size: 180634
-Filename: enigma2-locale-lt_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-lt_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: lt
 OE: enigma2
@@ -683,14 +683,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-lv
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 2c7a1f89d40b2da40c08033cfbb8ec6a
+MD5Sum: 33efeb23425cf97e0b239ba54eb020c7
 Size: 21618
-Filename: enigma2-locale-lv_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-lv_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: lv
 OE: enigma2
@@ -731,14 +731,14 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-locale-nb
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: f27bc1609c17eb1fc70ceb27d554de16
-Size: 65016
-Filename: enigma2-locale-nb_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 512f56e051a7e0a5c55c2c25d0484600
+Size: 65018
+Filename: enigma2-locale-nb_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: nb
 OE: enigma2
@@ -747,14 +747,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-nl
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: f80d0e175259964098c27e9993c17480
+MD5Sum: 7c9855be7519b9472c625650ddeab241
 Size: 257386
-Filename: enigma2-locale-nl_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-nl_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: nl
 OE: enigma2
@@ -763,14 +763,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-nn
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: d123a61b312c46f3b618da4633a0bcb4
+MD5Sum: 39b1c6847da34be00408ea58c2b46679
 Size: 61856
-Filename: enigma2-locale-nn_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-nn_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: nn
 OE: enigma2
@@ -779,14 +779,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-pl
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 19127f92cdea905c1c886500088bad00
-Size: 263366
-Filename: enigma2-locale-pl_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 71a4057a3ef2a05d43954abd9ff2bac0
+Size: 263368
+Filename: enigma2-locale-pl_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: pl
 OE: enigma2
@@ -795,14 +795,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-pt-br
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: b585bee5973d6f37b752efeaaf55e340
+MD5Sum: 595c37965baa442b411e85e48801c7f0
 Size: 44022
-Filename: enigma2-locale-pt-br_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-pt-br_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: pt-br
 OE: enigma2
@@ -811,14 +811,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-pt
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 6ecdb58b980cb18c78af5aff8a5ef9cc
-Size: 96492
-Filename: enigma2-locale-pt_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 8fc60e7b20f89489fc069447eed320c0
+Size: 96494
+Filename: enigma2-locale-pt_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: pt
 OE: enigma2
@@ -827,14 +827,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-ro
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: db22f24fe9fd2c44810c15c9de583d36
-Size: 19548
-Filename: enigma2-locale-ro_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 51e77d9c2d864296e869d373868ef77a
+Size: 19550
+Filename: enigma2-locale-ro_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: ro
 OE: enigma2
@@ -843,14 +843,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-ru
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: ff37b41843bda36951aefd856c5b2b3c
-Size: 237336
-Filename: enigma2-locale-ru_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 3b0d5c16cb5eef668d8a5e41c05cd07c
+Size: 237338
+Filename: enigma2-locale-ru_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: ru
 OE: enigma2
@@ -859,14 +859,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-sk
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 3ae69b93e491cc6135aeb4b9ca1fe844
+MD5Sum: 3bbf0be2af5e185d00d9c7c7c064248d
 Size: 265618
-Filename: enigma2-locale-sk_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-sk_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: sk
 OE: enigma2
@@ -875,14 +875,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-sl
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 40e8e97603d82a60d36b9e788a0a0738
+MD5Sum: af53e2124cf15da4d5346b582c8b5608
 Size: 26236
-Filename: enigma2-locale-sl_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-sl_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: sl
 OE: enigma2
@@ -891,14 +891,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-sq
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 376c5baa3bbc80bdce99e2d13fded088
-Size: 92024
-Filename: enigma2-locale-sq_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: f7f5927b82a81d9707b2fa79e194f37f
+Size: 92026
+Filename: enigma2-locale-sq_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: sq
 OE: enigma2
@@ -907,14 +907,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-sr
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 22334f66113ceaea250c9ff92ceb7b1a
+MD5Sum: f91f3d05bec0dfc761f76b64e1e64eaa
 Size: 258236
-Filename: enigma2-locale-sr_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-sr_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: sr
 OE: enigma2
@@ -923,14 +923,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-sv
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: ab88aadef85a4444a889958e74b527ca
+MD5Sum: 4695a1c8ae2e3e8d79fbbed383c418e3
 Size: 232170
-Filename: enigma2-locale-sv_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-sv_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: sv
 OE: enigma2
@@ -939,14 +939,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-ta
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: e8417ace2fce390cf3ea197a7dfc4e95
+MD5Sum: b7a3310d37865951c8777d25688f58b8
 Size: 266626
-Filename: enigma2-locale-ta_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-ta_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: ta
 OE: enigma2
@@ -955,14 +955,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-th
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 4b262d60921c5326b77885ca75ae3b5d
-Size: 23460
-Filename: enigma2-locale-th_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 580348842f862408026e4f347684dc36
+Size: 23464
+Filename: enigma2-locale-th_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: th
 OE: enigma2
@@ -971,14 +971,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-tr
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 1d53198e809888fce55da2a1cdb94aeb
-Size: 260942
-Filename: enigma2-locale-tr_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 5ea4f3a58d9510fca80a6d77543dcee5
+Size: 260944
+Filename: enigma2-locale-tr_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: tr
 OE: enigma2
@@ -987,14 +987,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-uk
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 03e3921cd1fa4d8e41599f722dd4fc6a
-Size: 290256
-Filename: enigma2-locale-uk_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 8af4299c5d7a5a3eac1e2626905874e5
+Size: 290258
+Filename: enigma2-locale-uk_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: uk
 OE: enigma2
@@ -1003,14 +1003,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-vi
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 2ca80c2559268ab51824e603c4f6778d
+MD5Sum: cd258f9588904005ef7b50e7f2541b51
 Size: 126466
-Filename: enigma2-locale-vi_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-vi_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: vi
 OE: enigma2
@@ -1019,14 +1019,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-zh-cn
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 3e3cd150db8e070ab3b44122bac50bb8
-Size: 249374
-Filename: enigma2-locale-zh-cn_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 0aaf17968298a24d17e482d087a79d5f
+Size: 249376
+Filename: enigma2-locale-zh-cn_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: zh-cn
 OE: enigma2
@@ -1035,14 +1035,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-locale-zh-hk
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 05d25526fe0a2afe1feebb88ae82c8d2
+MD5Sum: 6be51ea3f2a0a52107fd5c9f2f844010
 Size: 26224
-Filename: enigma2-locale-zh-hk_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-locale-zh-hk_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: zh-hk
 OE: enigma2
@@ -1579,14 +1579,14 @@ License: MIT
 Priority: optional
 
 Package: enigma2-plugin-extensions-atilehd
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: b23894a38bf2dd84dcc27bb1924e33c4
-Size: 13426
-Filename: enigma2-plugin-extensions-atilehd_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: fd5237ed1239933ef11026e52df5b432
+Size: 13430
+Filename: enigma2-plugin-extensions-atilehd_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: extensions-atilehd
 OE: enigma2
@@ -1595,14 +1595,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-cutlisteditor
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: aio-grab, enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 2a17772a90e6b4e1af00c278a7e490b1
-Size: 12688
-Filename: enigma2-plugin-extensions-cutlisteditor_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 8c30608e6e7f062b7f33dd7a100c47ad
+Size: 12690
+Filename: enigma2-plugin-extensions-cutlisteditor_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: extensions-cutlisteditor
 OE: enigma2
@@ -1611,15 +1611,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-dvdburn
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: dvd+rw-tools, dvdauthor, enigma2, genisoimage, mjpegtools, replex
 Recommends: kernel-module-sg
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 2d1d863b927ee00ff90d85cdc658dbd7
-Size: 846182
-Filename: enigma2-plugin-extensions-dvdburn_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: e7b4361bd107eed2f9fd1e54fac3787e
+Size: 846190
+Filename: enigma2-plugin-extensions-dvdburn_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: extensions-dvdburn
 OE: enigma2
@@ -1628,15 +1628,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-dvdplayer
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Recommends: kernel-module-cdrom, kernel-module-isofs, kernel-module-sr-mod, kernel-module-udf
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 19c778492d0f2ba139f4398163816651
-Size: 3878
-Filename: enigma2-plugin-extensions-dvdplayer_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 1943073c84caa188729661ecde978499
+Size: 3880
+Filename: enigma2-plugin-extensions-dvdplayer_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: extensions-dvdplayer
 OE: enigma2
@@ -1645,14 +1645,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-filecommander
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2, python3-puremagic
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 9da2b4ad752a6b95ca289897751f843e
+MD5Sum: 58df1185e8372085bf8dcfedb66e6097
 Size: 91418
-Filename: enigma2-plugin-extensions-filecommander_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-plugin-extensions-filecommander_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: extensions-filecommander
 OE: enigma2
@@ -1661,14 +1661,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-mediaplayer
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: d2ba34e8da47b5509ec5308a5cff405e
+MD5Sum: fa7945e73efadce0eea81bcbe8407294
 Size: 37126
-Filename: enigma2-plugin-extensions-mediaplayer_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-plugin-extensions-mediaplayer_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: extensions-mediaplayer
 OE: enigma2
@@ -1677,14 +1677,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-mediascanner
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 0d850a9dfb8cb168559ebf449992662e
-Size: 6206
-Filename: enigma2-plugin-extensions-mediascanner_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 05d51ae1a5dc4775f8eb9c70a501aa5c
+Size: 6208
+Filename: enigma2-plugin-extensions-mediascanner_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: extensions-mediascanner
 OE: enigma2
@@ -1693,14 +1693,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-pictureplayer
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 76e82b9dd2c096639d6832f73aed9396
+MD5Sum: a682ce99f5631fb499759cc06ea71eab
 Size: 27324
-Filename: enigma2-plugin-extensions-pictureplayer_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-plugin-extensions-pictureplayer_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: extensions-pictureplayer
 OE: enigma2
@@ -1709,14 +1709,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-programmlistenupdater
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 5465a38b6b142f20994f8f5a2f4503c3
-Size: 19070
-Filename: enigma2-plugin-extensions-programmlistenupdater_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: e9f3321ec82aab451d90a6236c1de4b0
+Size: 19072
+Filename: enigma2-plugin-extensions-programmlistenupdater_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: extensions-programmlistenupdater
 OE: enigma2
@@ -1725,7 +1725,7 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-quadpip
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2, xc-mosaic
 Provides: enigma2-plugin-systemplugins-quadpip
 Replaces: enigma2-plugin-systemplugins-quadpip
@@ -1733,9 +1733,9 @@ Conflicts: enigma2-plugin-systemplugins-quadpip
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: caec258dd3bc98ed28bc69ae0ab9fad0
-Size: 26274
-Filename: enigma2-plugin-extensions-quadpip_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: b19b879ae08feae67b36f21573e4ac43
+Size: 26314
+Filename: enigma2-plugin-extensions-quadpip_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: extensions-quadpip
 OE: enigma2
@@ -1777,14 +1777,14 @@ License: GPL-3.0-only AND MIT
 Priority: optional
 
 Package: enigma2-plugin-extensions-socketmmi
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2, libc6 (>= 2.44+git0+34106fee69), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0), libxml2 (>= 2.15.4)
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 856bdd4a901db509145127a9333cab1c
-Size: 16374
-Filename: enigma2-plugin-extensions-socketmmi_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: bfdca5b094a56a6874de0efeff2e500e
+Size: 16376
+Filename: enigma2-plugin-extensions-socketmmi_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: extensions-socketmmi
 OE: enigma2
@@ -1793,14 +1793,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-streamlinkwrapper
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2, streamlink
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 33fe9b201ad69737aa3cea98eb308d69
-Size: 2208
-Filename: enigma2-plugin-extensions-streamlinkwrapper_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: f36cc9e8d13293491cf6fbdfa95c605d
+Size: 2206
+Filename: enigma2-plugin-extensions-streamlinkwrapper_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: Enables support for streamlink url scheme in bouquet list.
 OE: enigma2
@@ -1841,14 +1841,14 @@ License: GPL-3.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-tuxboxplugins
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 5db2ff7f6579284de896e9d5027c1c60
-Size: 5308
-Filename: enigma2-plugin-extensions-tuxboxplugins_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: a1f28bfe28d78ea2b3df6a5ebab5f658
+Size: 5310
+Filename: enigma2-plugin-extensions-tuxboxplugins_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: extensions-tuxboxplugins
 OE: enigma2
@@ -1857,14 +1857,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-ytdlpwrapper
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2, python3-yt-dlp
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: abc155a3ae0fe68bd2c0ac54bfb13dd3
-Size: 2572
-Filename: enigma2-plugin-extensions-ytdlpwrapper_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: fcd89cb266f33d7d81b0ae38c6437df7
+Size: 2574
+Filename: enigma2-plugin-extensions-ytdlpwrapper_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: Enables support for YT-DLP url scheme in bouquet list.
 OE: enigma2
@@ -1873,14 +1873,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-extensions-ytdlwrapper
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2, python3-youtube-dl
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: bbae335feb19c70957a8bf0481b4beec
-Size: 2290
-Filename: enigma2-plugin-extensions-ytdlwrapper_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: b6785fea3f54090d412537f26ea5fe86
+Size: 2292
+Filename: enigma2-plugin-extensions-ytdlwrapper_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: Enables support for Youtube-DL url scheme in bouquet list.
 OE: enigma2
@@ -1889,13 +1889,13 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-font-wqy-microhei
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: a9b6af9fd5095072842aba4789c198d3
+MD5Sum: a413832d5bb76385f369643db340b523
 Size: 2009688
-Filename: enigma2-plugin-font-wqy-microhei_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-plugin-font-wqy-microhei_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: Enigma2 is an experimental, but useful framebuffer-based frontend for DVB functions
 OE: enigma2
@@ -1904,14 +1904,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-amlfrq
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 919fa9e94e56bb44823ef72c97dc51b1
-Size: 12278
-Filename: enigma2-plugin-systemplugins-amlfrq_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 3ce779eaa613a96f964e4f2d370faa5f
+Size: 12294
+Filename: enigma2-plugin-systemplugins-amlfrq_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-amlfrq
 OE: enigma2
@@ -1953,14 +1953,14 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-cablescan
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 0aee7d1e719f7849eae4dbe6b58650a3
-Size: 9426
-Filename: enigma2-plugin-systemplugins-cablescan_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: ae700136b39d1af084abdc41ee358f3c
+Size: 9428
+Filename: enigma2-plugin-systemplugins-cablescan_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-cablescan
 OE: enigma2
@@ -1969,14 +1969,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-commoninterfaceassignment
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 72bda6ae61905bf44a33495ffc7adb4d
-Size: 18306
-Filename: enigma2-plugin-systemplugins-commoninterfaceassignment_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 54f1f2d9a31f9ff90bf36a4f7b06ab6f
+Size: 18308
+Filename: enigma2-plugin-systemplugins-commoninterfaceassignment_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-commoninterfaceassignment
 OE: enigma2
@@ -2049,14 +2049,14 @@ License: MIT
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-defaultservicesscanner
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 87d765fa9d23567cb50b274a0e27be62
+MD5Sum: 1d739884c7e42bb503fedd9e66fe7afd
 Size: 4994
-Filename: enigma2-plugin-systemplugins-defaultservicesscanner_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-plugin-systemplugins-defaultservicesscanner_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-defaultservicesscanner
 OE: enigma2
@@ -2065,14 +2065,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-diseqctester
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 70c2d829f69b518497d21774719435a4
+MD5Sum: 02a5dd50bea77318cb94e7e4e4e8ada1
 Size: 17540
-Filename: enigma2-plugin-systemplugins-diseqctester_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-plugin-systemplugins-diseqctester_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-diseqctester
 OE: enigma2
@@ -2081,14 +2081,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-fastchannelchange
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: ac23af1fb3cb0c01fd63640bd44b93d6
+MD5Sum: cc6147a3def25e894e732678d37e1329
 Size: 13126
-Filename: enigma2-plugin-systemplugins-fastchannelchange_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-plugin-systemplugins-fastchannelchange_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-fastchannelchange
 OE: enigma2
@@ -2097,14 +2097,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-fastscan
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: fdc796a1bbd5fa783101e805f3ecefbf
-Size: 15534
-Filename: enigma2-plugin-systemplugins-fastscan_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 048387f6c89c8e2fbb37670acbdb06ac
+Size: 15536
+Filename: enigma2-plugin-systemplugins-fastscan_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-fastscan
 OE: enigma2
@@ -2113,14 +2113,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-hotplug
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 752a9e7b39d2be3546936c882bd10587
-Size: 9490
-Filename: enigma2-plugin-systemplugins-hotplug_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 58c5b9b1bf317b1e98cf4f863a34f655
+Size: 9492
+Filename: enigma2-plugin-systemplugins-hotplug_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-hotplug
 OE: enigma2
@@ -2129,14 +2129,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-icetv
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 45ea116f89cb33392965767fed962e8b
+MD5Sum: e8e1263f8780028a9d56831c4fb1b8b9
 Size: 58776
-Filename: enigma2-plugin-systemplugins-icetv_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+Filename: enigma2-plugin-systemplugins-icetv_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-icetv
 OE: enigma2
@@ -2145,16 +2145,16 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-lcnscanner
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Replaces: enigma2-plugin-systemplugins-terrestrialscan
 Conflicts: enigma2-plugin-systemplugins-terrestrialscan
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 462cb792cbca3b50de9290133fe2f7c9
-Size: 22592
-Filename: enigma2-plugin-systemplugins-lcnscanner_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 66f438973d869b184a4f69cec12be0fb
+Size: 22594
+Filename: enigma2-plugin-systemplugins-lcnscanner_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-lcnscanner
 OE: enigma2
@@ -2163,14 +2163,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-positionersetup
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: fa872b1b5480527c26244bbae27bd6e5
-Size: 44106
-Filename: enigma2-plugin-systemplugins-positionersetup_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 1b9816b45be22229fa01e356be14e41b
+Size: 44108
+Filename: enigma2-plugin-systemplugins-positionersetup_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-positionersetup
 OE: enigma2
@@ -2179,14 +2179,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-satelliteequipmentcontrol
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 2a19bd3daca849e38d3e6c5e5f62c957
-Size: 2962
-Filename: enigma2-plugin-systemplugins-satelliteequipmentcontrol_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 200b49b248b14647378dfd1bc965e196
+Size: 2970
+Filename: enigma2-plugin-systemplugins-satelliteequipmentcontrol_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-satelliteequipmentcontrol
 OE: enigma2
@@ -2195,14 +2195,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-satfinder
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 1e04a343df5f8867df97718f7d3abaf4
-Size: 14308
-Filename: enigma2-plugin-systemplugins-satfinder_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 19823ea1dd6c3878ca18d591d3746313
+Size: 14310
+Filename: enigma2-plugin-systemplugins-satfinder_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-satfinder
 OE: enigma2
@@ -2211,14 +2211,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-videoclippingsetup
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 6f7969fa33509fc100a33550d6960aac
-Size: 5238
-Filename: enigma2-plugin-systemplugins-videoclippingsetup_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 8974ca4542b7aa306390013a413dd79f
+Size: 5242
+Filename: enigma2-plugin-systemplugins-videoclippingsetup_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-videoclippingsetup
 OE: enigma2
@@ -2227,14 +2227,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-videoenhancement
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 8ebbc1391761f7aee0f28c53b765b220
-Size: 14100
-Filename: enigma2-plugin-systemplugins-videoenhancement_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 4b2be48b96e85c51fcdf0d60da5c8882
+Size: 14102
+Filename: enigma2-plugin-systemplugins-videoenhancement_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-videoenhancement
 OE: enigma2
@@ -2243,14 +2243,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-videotune
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: fc259cca446f4d1e21e9726fb87b4554
-Size: 12660
-Filename: enigma2-plugin-systemplugins-videotune_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 3447f29f6acfca10a3dfe1a09ea29ec9
+Size: 12662
+Filename: enigma2-plugin-systemplugins-videotune_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-videotune
 OE: enigma2
@@ -2259,14 +2259,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-plugin-systemplugins-vps
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: enigma2, libc6 (>= 2.44+git0+34106fee69), libgcc1 (>= 16.2.0), libstdc++6 (>= 16.2.0), libxml2 (>= 2.15.4)
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: ced33eb97679bd88b47088ef0d971d5d
-Size: 84464
-Filename: enigma2-plugin-systemplugins-vps_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 751c72fb17e885b5ffdfbfe822dbfef3
+Size: 84466
+Filename: enigma2-plugin-systemplugins-vps_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: systemplugins-vps
 OE: enigma2
@@ -2275,13 +2275,13 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2-po
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 39233c2ac60544357fdf0887d0e0e0de
-Size: 11172838
-Filename: enigma2-po_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 2be199fee735002b828cadbd22fd35d7
+Size: 11173592
+Filename: enigma2-po_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: Enigma2 is an experimental, but useful framebuffer-based frontend for DVB functions
 OE: enigma2
@@ -2290,7 +2290,7 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: enigma2
-Version: 8.0.1+git36325+01a120d0+01a120d84f-r1
+Version: 8.0.1+git36339+adf5f470+adf5f47734-r1
 Depends: alsa-conf, enigma2-fonts, enigma2-plugin-font-wqy-microhei, enigma2-plugin-skins-metrix-atv, ethtool, ffmpeg, font-valis-enigma, glibc-gconv-cp1250, glibc-gconv-iso8859-15, gstreamer1.0 (>= 1.28.8), iw, libasound2 (>= 1.2.16.1), libavahi-client3 (>= 0.9~rc5), libavahi-common3 (>= 0.9~rc5), libbluray (>= v1.4.0+git3077+7121a000+7121a00c53), libc6 (>= 2.44+git0+34106fee69), libcrypt2 (>= 4.5.2), libcrypto4 (>= 4.1.0), libcurl4 (>= 8.23.0), libdreamdvd0 (>= 1.1+git233+975333a0+975333a755), libdvbsi++1 (>= 0.3.9+git130+f3c40ea0+f3c40ea6da), libfreetype6 (>= 2.15.0), libfribidi0 (>= 1.0.17), libgcc1 (>= 16.2.0), libgif7 (>= 6.1.3), libglib-2.0-0 (>= 2.90.0), libgomp1 (>= 16.2.0), libgstpbutils-1.0-0 (>= 1.28.8), libgstvideo-1.0-0 (>= 1.28.8), libharfbuzz0 (>= 14.6.0), libjpeg62 (>= 3.2.0), libpng16-16 (>= 1.6.59), libpython3.14-1.0 (>= 3.14.9), libsigc-3.0-0 (>= 3.6.0), libssl4 (>= 4.1.0), libstdc++6 (>= 16.2.0), libswscale10 (>= 9.0.2), libtuxtxt0 (>= 2.0+git91+9319ad40+9319ad4058), libtuxtxt32bpp0 (>= 2.0+git91+9319ad40+9319ad4058), libudfread3 (>= 1.2.0+git126+139a2190+139a219452), libwebp (>= 1.6.0), libxml2 (>= 2.15.4), oe-alliance-branding, openatv-autorestore, python3-asyncio, python3-codecs, python3-core, python3-crypt, python3-email, python3-fcntl, python3-image, python3-mime, python3-mmap, python3-netclient, python3-netifaces, python3-netserver, python3-pickle, python3-pillow, python3-process, python3-pyopenssl, python3-pyusb, python3-shell, python3-six, python3-threading, python3-treq, python3-twisted-core, python3-twisted-web, python3-wifi, python3-xml, python3-zopeinterface, socketdaemon, wireless-tools, wpa-supplicant, xc-dreamaudiod, xc-hdmimode, xc-transcode
 Provides: enigma2-plugin-systemplugins-networkbrowser, enigma2-plugin-systemplugins-networkwizard, enigma2-plugin-systemplugins-softwaremanager, enigma2-plugin-systemplugins-wirelesslan
 Replaces: enigma2-plugin-systemplugins-networkbrowser, enigma2-plugin-systemplugins-networkwizard, enigma2-plugin-systemplugins-softwaremanager, enigma2-plugin-systemplugins-wirelesslan
@@ -2299,9 +2299,9 @@ Recommends: glib-networking, glibc-gconv-utf-16, gstreamer1.0-plugin-subsink, gs
 Section: base
 Architecture: xcyber
 Maintainer: OE-Alliance
-MD5Sum: 15dbd4646b080072a10d58f190f219c8
-Size: 6663408
-Filename: enigma2_8.0.1+git36325+01a120d0+01a120d84f-r1_xcyber.ipk
+MD5Sum: 3cb2da85ed49889d55e450f8cbcc0deb
+Size: 6666230
+Filename: enigma2_8.0.1+git36339+adf5f470+adf5f47734-r1_xcyber.ipk
 Source: enigma2.bb
 Description: Enigma2 is an experimental, but useful framebuffer-based frontend for DVB functions
 OE: enigma2
@@ -17035,7 +17035,7 @@ Depends: libc6 (>= 2.44+git0+34106fee69)
 Section: base
 Architecture: xcyber
 Maintainer: oe-alliance team
-MD5Sum: f02e312a0612b068700f54658c89d0b6
+MD5Sum: 8226d6bb4e312a4dfe443a6f1d4a3a60
 Size: 103900
 Filename: oe-alliance-branding_8.0.1+git1173+298b3f20+298b3f2ab2-r4-xcyber_xcyber.ipk
 Source: oe-alliance-branding.bb
