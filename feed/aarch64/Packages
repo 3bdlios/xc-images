@@ -144,32 +144,32 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: aio-grab-dev
-Version: 2.0+git143+d63b2790+d63b2790eb-r0
-Recommends: aio-grab (= 2.0+git143+d63b2790+d63b2790eb-r0), glibc-dev, jpeg-dev, libgomp-dev, libjpeg-turbo-dev, libpng-dev, zlib-dev
+Version: 2.0+git143+d63b2790+d63b2790eb-r0.xc3
+Recommends: aio-grab (= 2.0+git143+d63b2790+d63b2790eb-r0.xc3), glibc-dev, jpeg-dev, libgomp-dev, libjpeg-turbo-dev, libpng-dev, zlib-dev
 Section: devel
 Architecture: aarch64
 Maintainer: PLi team
-MD5Sum: ac8c3e872344479b42f953950cd7a0ae
-Size: 664
-Filename: aio-grab-dev_2.0+git143+d63b2790+d63b2790eb-r0_aarch64.ipk
+MD5Sum: 99e02a58c6f520a469eafa71198b53f5
+Size: 668
+Filename: aio-grab-dev_2.0+git143+d63b2790+d63b2790eb-r0.xc3_aarch64.ipk
 Source: aio-grab.bb
-Description: aio-grab version 2.0+git-r0 - Development files
+Description: aio-grab version 2.0+git-r0.xc3 - Development files
 OE: aio-grab
 HomePage: https://www.opena.tv
 License: GPL-2.0-only
 Priority: optional
 
 Package: aio-grab
-Version: 2.0+git143+d63b2790+d63b2790eb-r0
+Version: 2.0+git143+d63b2790+d63b2790eb-r0.xc3
 Depends: libc6 (>= 2.44+git0+34106fee69), libgomp1 (>= 16.2.0), libjpeg62 (>= 3.2.0), libpng16-16 (>= 1.6.59)
 Section: base
 Architecture: aarch64
 Maintainer: PLi team
-MD5Sum: 9e8bdda5376fdfa7e6faed833230c191
-Size: 39298
-Filename: aio-grab_2.0+git143+d63b2790+d63b2790eb-r0_aarch64.ipk
+MD5Sum: ad375cb932fece4044b14eccfc552f65
+Size: 39308
+Filename: aio-grab_2.0+git143+d63b2790+d63b2790eb-r0.xc3_aarch64.ipk
 Source: aio-grab.bb
-Description: aio-grab version 2.0+git-r0
+Description: aio-grab version 2.0+git-r0.xc3
 OE: aio-grab
 HomePage: https://www.opena.tv
 License: GPL-2.0-only
