@@ -2034,6 +2034,23 @@ HomePage: http://www.serienserver.de
 License: GPL-2.0-or-later
 Priority: optional
 
+Package: enigma2-plugin-extensions-xcimageinstaller
+Version: 1.0-r0
+Depends: python3-compression, python3-core, python3-json, python3-netclient, python3-threading
+Provides: xc-image-installer
+Section: base
+Architecture: all
+Maintainer: openATV
+MD5Sum: b7c4b90814033b8b131fa344be2e1362
+Size: 21338
+Filename: enigma2-plugin-extensions-xcimageinstaller_1.0-r0_all.ipk
+Source: xc-image-installer_1.0.bb
+Description: XC Image Installer: install OpenATV or OpenBH on another multiboot slot of the XC X-CYBER
+OE: xc-image-installer
+HomePage: https://www.opena.tv
+License: GPL-2.0-only
+Priority: optional
+
 Package: enigma2-plugin-extensions-xstreamity-dev
 Version: 5.75-20261108-git649+8353ba30+8353ba3c15-r1
 Recommends: enigma2-plugin-extensions-xstreamity (= 5.75-20261108-git649+8353ba30+8353ba3c15-r1), python3-multiprocessing-dev, python3-pillow-dev, python3-requests-dev
