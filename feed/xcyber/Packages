@@ -16850,15 +16850,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: libtuxtxt-dev
-Version: 2.0+git91+9319ad40+9319ad4058-r0
+Version: 2.0+git92+14ede120+14ede12412-r0
 Depends: libtuxtxt
-Recommends: freetype-dev, glibc-dev, libpng-dev, libtuxtxt0 (= 2.0+git91+9319ad40+9319ad4058-r0), zlib-dev
+Recommends: freetype-dev, glibc-dev, libpng-dev, libtuxtxt0 (= 2.0+git92+14ede120+14ede12412-r0), zlib-dev
 Section: devel
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: efa68f09ac0faa3a7b1fd7a19fd3152a
+MD5Sum: 1b5f8251a25124be2f979c501b2889c0
 Size: 51350
-Filename: libtuxtxt-dev_2.0+git91+9319ad40+9319ad4058-r0_xcyber.ipk
+Filename: libtuxtxt-dev_2.0+git92+14ede120+14ede12412-r0_xcyber.ipk
 Source: libtuxtxt.bb
 Description: tuxbox libtuxtxt - Development files
 OE: libtuxtxt
@@ -16867,15 +16867,15 @@ License: LGPL-2.1-only
 Priority: optional
 
 Package: libtuxtxt0
-Version: 2.0+git91+9319ad40+9319ad4058-r0
+Version: 2.0+git92+14ede120+14ede12412-r0
 Depends: libc6 (>= 2.44+git0+34106fee69), libfreetype6 (>= 2.15.0), libz1 (>= 1.3.2)
 Provides: libtuxtxt
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: df7c516a9bc39b0105f12d3d9936718b
-Size: 44166
-Filename: libtuxtxt0_2.0+git91+9319ad40+9319ad4058-r0_xcyber.ipk
+MD5Sum: 496a65761ef88fada3160dc3c38d7aee
+Size: 44164
+Filename: libtuxtxt0_2.0+git92+14ede120+14ede12412-r0_xcyber.ipk
 Source: libtuxtxt.bb
 Description: tuxbox libtuxtxt
 OE: libtuxtxt
@@ -16884,16 +16884,16 @@ License: LGPL-2.1-only
 Priority: optional
 
 Package: libtuxtxt32bpp-dev
-Version: 2.0+git91+9319ad40+9319ad4058-r0
+Version: 2.0+git92+14ede120+14ede12412-r0
 Depends: tuxtxt-enigma2
 Provides: tuxtxt-enigma2-dev
-Recommends: freetype-dev, glibc-dev, libtuxtxt-dev, libtuxtxt32bpp0 (= 2.0+git91+9319ad40+9319ad4058-r0)
+Recommends: freetype-dev, glibc-dev, libtuxtxt-dev, libtuxtxt32bpp0 (= 2.0+git92+14ede120+14ede12412-r0)
 Section: devel
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: f1f2684caa79429d80ba72078eabe426
-Size: 788
-Filename: libtuxtxt32bpp-dev_2.0+git91+9319ad40+9319ad4058-r0_xcyber.ipk
+MD5Sum: ecbbbf475fa0deca843691c8a92604a8
+Size: 784
+Filename: libtuxtxt32bpp-dev_2.0+git92+14ede120+14ede12412-r0_xcyber.ipk
 Source: tuxtxt-enigma2.bb
 Description: tuxbox tuxtxt for 32bit framebuffer - Development files
 OE: tuxtxt-enigma2
@@ -16902,15 +16902,15 @@ License: LGPL-2.1-only
 Priority: optional
 
 Package: libtuxtxt32bpp0
-Version: 2.0+git91+9319ad40+9319ad4058-r0
-Depends: libc6 (>= 2.44+git0+34106fee69), libtuxtxt0 (>= 2.0+git91+9319ad40+9319ad4058)
+Version: 2.0+git92+14ede120+14ede12412-r0
+Depends: libc6 (>= 2.44+git0+34106fee69), libtuxtxt0 (>= 2.0+git92+14ede120+14ede12412)
 Provides: tuxtxt-enigma2
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 20ee20a568bf39ca71814064ac13dea2
-Size: 97016
-Filename: libtuxtxt32bpp0_2.0+git91+9319ad40+9319ad4058-r0_xcyber.ipk
+MD5Sum: 3bfb18aafbbc4bd744bfeb0cddf65dc3
+Size: 97330
+Filename: libtuxtxt32bpp0_2.0+git92+14ede120+14ede12412-r0_xcyber.ipk
 Source: tuxtxt-enigma2.bb
 Description: tuxbox tuxtxt for 32bit framebuffer
 OE: tuxtxt-enigma2
