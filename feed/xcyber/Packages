@@ -2812,15 +2812,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: kernel-module-aml-hardware-dmx-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-media-clock-5.15.196, kernel-module-stream-input-5.15.196
 Provides: kernel-module-aml-hardware-dmx
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 28a322fdd0f06c35469c02a1e86a01d4
+MD5Sum: 15545cb02f054d6a254bcd17273f3e26
 Size: 85368
-Filename: kernel-module-aml-hardware-dmx-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-aml-hardware-dmx-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: aml-hardware-dmx kernel module
 OE: xc-media-modules
@@ -2914,15 +2914,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: kernel-module-amvdec-debug-port-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-decoder-common-5.15.196
 Provides: kernel-module-amvdec-debug-port
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 90f99fce4918595db5e91e47f1f7d554
+MD5Sum: 1d8c616e6f508030e662fa85d75556a3
 Size: 9976
-Filename: kernel-module-amvdec-debug-port-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-amvdec-debug-port-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: amvdec-debug-port kernel module
 OE: xc-media-modules
@@ -2931,15 +2931,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: kernel-module-amvdec-h265-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-decoder-common-5.15.196, kernel-module-firmware-5.15.196, kernel-module-media-clock-5.15.196, kernel-module-pts-server-5.15.196, kernel-module-stream-input-5.15.196
 Provides: kernel-module-amvdec-h265
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: ea057c12044ed6510b50e43ffcde990a
-Size: 114908
-Filename: kernel-module-amvdec-h265-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+MD5Sum: 575d030a2860c66c4e4ac3294d76e383
+Size: 114918
+Filename: kernel-module-amvdec-h265-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: amvdec-h265 kernel module
 OE: xc-media-modules
@@ -2948,15 +2948,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: kernel-module-amvdec-mh264-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-decoder-common-5.15.196, kernel-module-firmware-5.15.196, kernel-module-media-clock-5.15.196, kernel-module-pts-server-5.15.196, kernel-module-stream-input-5.15.196
 Provides: kernel-module-amvdec-mh264
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: d94f5131d48a682f5e32ca34e5e090bb
+MD5Sum: 61e98f5128e29ea323e0788b9dc3d859
 Size: 126936
-Filename: kernel-module-amvdec-mh264-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-amvdec-mh264-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: amvdec-mh264 kernel module
 OE: xc-media-modules
@@ -2965,15 +2965,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: kernel-module-amvdec-mmjpeg-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-decoder-common-5.15.196, kernel-module-firmware-5.15.196, kernel-module-media-clock-5.15.196, kernel-module-pts-server-5.15.196
 Provides: kernel-module-amvdec-mmjpeg
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: d5e0c031376b3919d9e43bb8f4cf6c0d
+MD5Sum: 9ef57bc9ae6fa6941725d127cdd0a24a
 Size: 17502
-Filename: kernel-module-amvdec-mmjpeg-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-amvdec-mmjpeg-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: amvdec-mmjpeg kernel module
 OE: xc-media-modules
@@ -2982,15 +2982,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: kernel-module-amvdec-mmpeg12-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-decoder-common-5.15.196, kernel-module-firmware-5.15.196, kernel-module-media-clock-5.15.196, kernel-module-pts-server-5.15.196, kernel-module-stream-input-5.15.196
 Provides: kernel-module-amvdec-mmpeg12
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 2921d945495537c21837cc528d8b3914
+MD5Sum: e2c8cec37cbafcf788f8dc6f2ebcb139
 Size: 39110
-Filename: kernel-module-amvdec-mmpeg12-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-amvdec-mmpeg12-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: amvdec-mmpeg12 kernel module
 OE: xc-media-modules
@@ -2999,15 +2999,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: kernel-module-amvdec-mmpeg4-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-decoder-common-5.15.196, kernel-module-firmware-5.15.196, kernel-module-media-clock-5.15.196, kernel-module-pts-server-5.15.196
 Provides: kernel-module-amvdec-mmpeg4
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 977e921ced8727b0b8f09301476d6ead
+MD5Sum: e5cc01b58dc0205c64109ff5081a4d7a
 Size: 28354
-Filename: kernel-module-amvdec-mmpeg4-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-amvdec-mmpeg4-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: amvdec-mmpeg4 kernel module
 OE: xc-media-modules
@@ -3016,15 +3016,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: kernel-module-amvdec-vp9-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-decoder-common-5.15.196, kernel-module-firmware-5.15.196, kernel-module-media-clock-5.15.196, kernel-module-pts-server-5.15.196
 Provides: kernel-module-amvdec-vp9
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: d93f1e187fe08b29ae99ae5acdc5c444
+MD5Sum: c2c0f42bf8e9499fc45d53fb27ff480f
 Size: 81134
-Filename: kernel-module-amvdec-vp9-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-amvdec-vp9-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: amvdec-vp9 kernel module
 OE: xc-media-modules
@@ -4580,15 +4580,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: kernel-module-decoder-common-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-firmware-5.15.196, kernel-module-media-clock-5.15.196
 Provides: kernel-module-decoder-common
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 2279b0352b5af8f232485940c3f73624
+MD5Sum: e431fe30c1aa069e5937906d4cdc5885
 Size: 152372
-Filename: kernel-module-decoder-common-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-decoder-common-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: decoder-common kernel module
 OE: xc-media-modules
@@ -6008,15 +6008,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: kernel-module-encoder-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-decoder-common-5.15.196, kernel-module-encoder-common-5.15.196, kernel-module-firmware-5.15.196, kernel-module-media-clock-5.15.196
 Provides: kernel-module-encoder
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: b196707ebaf626eee6045a5712bd0a64
+MD5Sum: 78b7559e8aa152f9d9c7f074eceb157e
 Size: 36890
-Filename: kernel-module-encoder-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-encoder-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: encoder kernel module
 OE: xc-media-modules
@@ -6025,15 +6025,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: kernel-module-encoder-common-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196
 Provides: kernel-module-encoder-common
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 31a19faa69774b23df5a1534f0dfadcd
+MD5Sum: 603157ef4d8cfe423e3d73885405b24b
 Size: 4850
-Filename: kernel-module-encoder-common-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-encoder-common-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: encoder-common kernel module
 OE: xc-media-modules
@@ -6195,15 +6195,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: kernel-module-firmware-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-media-clock-5.15.196
 Provides: kernel-module-firmware
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 49970986fab53a689dc2de3e0212d9cc
+MD5Sum: 837fd2b4e088a82d3e60e9c6679de980
 Size: 16036
-Filename: kernel-module-firmware-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-firmware-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: firmware kernel module
 OE: xc-media-modules
@@ -8082,15 +8082,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: kernel-module-media-clock-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196
 Provides: kernel-module-media-clock
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 51797485665728faf22267df763162b5
+MD5Sum: 865faf53af01bf3f6a8d6b4b44e8f9a7
 Size: 30294
-Filename: kernel-module-media-clock-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-media-clock-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: media-clock kernel module
 OE: xc-media-modules
@@ -8099,15 +8099,15 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: kernel-module-media-sync-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-aml-hardware-dmx-5.15.196, kernel-module-stream-input-5.15.196
 Provides: kernel-module-media-sync
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: d94afe396a1af1044854a705d17eba91
+MD5Sum: 96a6f74a4efad4763dd7fc7486c7f105
 Size: 45902
-Filename: kernel-module-media-sync-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-media-sync-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: media-sync kernel module
 OE: xc-media-modules
@@ -10445,15 +10445,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: kernel-module-pts-server-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196
 Provides: kernel-module-pts-server
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: c78c3622200b426d98b1c4589f3dbff0
+MD5Sum: 83c346622211a9cc3ab8a9549729a97b
 Size: 19912
-Filename: kernel-module-pts-server-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-pts-server-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: pts-server kernel module
 OE: xc-media-modules
@@ -14015,15 +14015,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: kernel-module-stream-input-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-decoder-common-5.15.196, kernel-module-firmware-5.15.196, kernel-module-media-clock-5.15.196, kernel-module-pts-server-5.15.196
 Provides: kernel-module-stream-input
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 32d69d200a1085b3f1c54a80ec8751c2
+MD5Sum: 2071b5d4844f1600f592491517656017
 Size: 80972
-Filename: kernel-module-stream-input-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-stream-input-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: stream-input kernel module
 OE: xc-media-modules
@@ -14899,15 +14899,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: kernel-module-video-framerate-adapter-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-decoder-common-5.15.196
 Provides: kernel-module-video-framerate-adapter
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: c8163e28a5a7e406f09feb0322d65617
+MD5Sum: a0a5d42ddfac694aee0d8d0f8704e9b6
 Size: 4066
-Filename: kernel-module-video-framerate-adapter-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-video-framerate-adapter-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: video-framerate-adapter kernel module
 OE: xc-media-modules
@@ -14933,15 +14933,15 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: kernel-module-vpu-5.15.196
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-5.15.196, kernel-module-encoder-common-5.15.196, kernel-module-media-clock-5.15.196
 Provides: kernel-module-vpu
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 68382c8d36e19fac444039860b648033
+MD5Sum: 11302f329a91910b65c0722ccfa5b365
 Size: 30564
-Filename: kernel-module-vpu-5.15.196_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: kernel-module-vpu-5.15.196_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: vpu kernel module
 OE: xc-media-modules
@@ -19374,14 +19374,14 @@ License: GPL-2.0-only
 Priority: optional
 
 Package: xc-media-modules-dev
-Version: git19+ef50c770+ef50c77059-r1
-Recommends: kernel-5.15.196-dev, kernel-module-aml-hardware-dmx-5.15.196-dev, kernel-module-aml-hardware-dmx-dev, kernel-module-amvdec-debug-port-5.15.196-dev, kernel-module-amvdec-h265-5.15.196-dev, kernel-module-amvdec-mh264-5.15.196-dev, kernel-module-amvdec-mmjpeg-5.15.196-dev, kernel-module-amvdec-mmpeg12-5.15.196-dev, kernel-module-amvdec-mmpeg4-5.15.196-dev, kernel-module-amvdec-vp9-5.15.196-dev, kernel-module-decoder-common-5.15.196-dev, kernel-module-encoder-5.15.196-dev, kernel-module-encoder-common-5.15.196-dev, kernel-module-encoder-common-dev, kernel-module-encoder-dev, kernel-module-firmware-5.15.196-dev, kernel-module-media-clock-5.15.196-dev, kernel-module-media-sync-5.15.196-dev, kernel-module-pts-server-5.15.196-dev, kernel-module-stream-input-5.15.196-dev, kernel-module-video-framerate-adapter-5.15.196-dev, kernel-module-vpu-5.15.196-dev, kernel-module-vpu-dev, xc-media-modules (= git19+ef50c770+ef50c77059-r1), xc-media-modules-video-firmware-dev
+Version: git19+ef50c770+ef50c77059-r2
+Recommends: kernel-5.15.196-dev, kernel-module-aml-hardware-dmx-5.15.196-dev, kernel-module-aml-hardware-dmx-dev, kernel-module-amvdec-debug-port-5.15.196-dev, kernel-module-amvdec-h265-5.15.196-dev, kernel-module-amvdec-mh264-5.15.196-dev, kernel-module-amvdec-mmjpeg-5.15.196-dev, kernel-module-amvdec-mmpeg12-5.15.196-dev, kernel-module-amvdec-mmpeg4-5.15.196-dev, kernel-module-amvdec-vp9-5.15.196-dev, kernel-module-decoder-common-5.15.196-dev, kernel-module-encoder-5.15.196-dev, kernel-module-encoder-common-5.15.196-dev, kernel-module-encoder-common-dev, kernel-module-encoder-dev, kernel-module-firmware-5.15.196-dev, kernel-module-media-clock-5.15.196-dev, kernel-module-media-sync-5.15.196-dev, kernel-module-pts-server-5.15.196-dev, kernel-module-stream-input-5.15.196-dev, kernel-module-video-framerate-adapter-5.15.196-dev, kernel-module-vpu-5.15.196-dev, kernel-module-vpu-dev, xc-media-modules (= git19+ef50c770+ef50c77059-r2), xc-media-modules-video-firmware-dev
 Section: devel
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 888f0ea4206d60edc41fd18df1cfb5d8
+MD5Sum: d5e0c9b144049c6807e83fd3eccc72e2
 Size: 71798
-Filename: xc-media-modules-dev_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: xc-media-modules-dev_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: Amlogic transport stream input, hardware demux and video decoder modules - Development files
 OE: xc-media-modules
@@ -19390,13 +19390,13 @@ License: GPL-2.0-or-later
 Priority: optional
 
 Package: xc-media-modules-video-firmware
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: cbd21ea1823af865d2f34ef9eef8d6bf
+MD5Sum: d7cda61a3e631a3376e803dd7abb5acc
 Size: 105438
-Filename: xc-media-modules-video-firmware_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: xc-media-modules-video-firmware_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: Amlogic transport stream input, hardware demux and video decoder modules
 OE: xc-media-modules
@@ -19405,16 +19405,16 @@ License: LicenseRef-Proprietary
 Priority: optional
 
 Package: xc-media-modules
-Version: git19+ef50c770+ef50c77059-r1
+Version: git19+ef50c770+ef50c77059-r2
 Depends: kernel-module-aml-hardware-dmx, kernel-module-aml-hardware-dmx-5.15.196, kernel-module-amvdec-debug-port-5.15.196, kernel-module-amvdec-h265-5.15.196, kernel-module-amvdec-mh264-5.15.196, kernel-module-amvdec-mmjpeg-5.15.196, kernel-module-amvdec-mmpeg12-5.15.196, kernel-module-amvdec-mmpeg4-5.15.196, kernel-module-amvdec-vp9-5.15.196, kernel-module-decoder-common-5.15.196, kernel-module-encoder, kernel-module-encoder-5.15.196, kernel-module-encoder-common, kernel-module-encoder-common-5.15.196, kernel-module-firmware-5.15.196, kernel-module-media-clock-5.15.196, kernel-module-media-sync-5.15.196, kernel-module-pts-server-5.15.196, kernel-module-stream-input-5.15.196, kernel-module-video-framerate-adapter-5.15.196, kernel-module-vpu, kernel-module-vpu-5.15.196, xc-media-modules-video-firmware
 Provides: gtx-media-modules
 Replaces: gtx-media-modules
 Section: base
 Architecture: xcyber
 Maintainer: openATV
-MD5Sum: 291970d57c1e127dd2b6ea17b672ce20
+MD5Sum: b60db23a15e2bbb94e188e05cff1cd65
 Size: 1174
-Filename: xc-media-modules_git19+ef50c770+ef50c77059-r1_xcyber.ipk
+Filename: xc-media-modules_git19+ef50c770+ef50c77059-r2_xcyber.ipk
 Source: xc-media-modules_1.0.bb
 Description: Amlogic transport stream input, hardware demux and video decoder modules
 OE: xc-media-modules
