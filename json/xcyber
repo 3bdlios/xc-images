@@ -1,1 +1,16 @@
-{}
+{
+ "OpenBH 6.0": {
+  "openbh-6.0-xcyber-20261204_multiboot.zip": {
+   "link": "https://github.com/3bdlios/xc-images/releases/download/openbh-xcyber-20261204/openbh-6.0-xcyber-20261204_multiboot.zip",
+   "name": "openbh-6.0-xcyber-20261204_multiboot.zip",
+   "size": 181685632
+  }
+ },
+ "OpenATV 8.0.1": {
+  "openatv-8.0.1-xcyber-20261203_multiboot.zip": {
+   "link": "https://github.com/3bdlios/xc-images/releases/download/openatv-xcyber-20261203/openatv-8.0.1-xcyber-20261203_multiboot.zip",
+   "name": "openatv-8.0.1-xcyber-20261203_multiboot.zip",
+   "size": 198365253
+  }
+ }
+}
