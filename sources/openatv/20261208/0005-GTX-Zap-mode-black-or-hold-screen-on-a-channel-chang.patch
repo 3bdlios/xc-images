@@ -1,0 +1,62 @@
+From 915405a12ff0dc6d510413b46931b5ae4fc4fdb0 Mon Sep 17 00:00:00 2001
+From: XC <3bdlios@gmail.com>
+Date: Wed, 2 Dec 2026 23:25:17 +0300
+Subject: [PATCH] GTX: Zap mode (black or hold screen on a channel change)
+
+The Amlogic video layer keeps or blanks the last picture on a channel change
+by /sys/class/video/blackout_policy. Offer it as the Zap mode setting on the
+GTX family (Black screen / Hold screen); the default keeps the picture as
+before.
+---
+ lib/python/Components/SystemInfo.py  |  3 ++-
+ lib/python/Components/UsageConfig.py | 20 ++++++++++++++------
+ 2 files changed, 16 insertions(+), 7 deletions(-)
+
+diff --git a/lib/python/Components/SystemInfo.py b/lib/python/Components/SystemInfo.py
+index ae3b64fa61..c670f20715 100644
+--- a/lib/python/Components/SystemInfo.py
++++ b/lib/python/Components/SystemInfo.py
+@@ -714,7 +714,8 @@ BoxInfo.setItem("VideoDestinationConfigurable", fileExists("/proc/stb/vmpeg/0/ds
+ BoxInfo.setItem("WakeOnLAN", fileCheck("/proc/stb/power/wol") or fileCheck("/proc/stb/fp/wol") or fileCheck("/proc/stb/fp/phy_powered"))
+ BoxInfo.setItem("WakeOnLANType", getWakeOnLANType(BoxInfo.getItem("WakeOnLAN")))
+ BoxInfo.setItem("XcoreVFD", MODEL in ("xc7346", "xc7439"))
+-BoxInfo.setItem("ZapMode", fileCheck("/proc/stb/video/zapmode") or fileCheck("/proc/stb/video/zapping_mode"))
++# GTX family: the Amlogic video layer keeps (0) or blanks (1) the last picture on a channel change.
++BoxInfo.setItem("ZapMode", fileCheck("/proc/stb/video/zapmode") or fileCheck("/proc/stb/video/zapping_mode") or (MACHINEBUILD in ("gtxcombo", "gtcombo", "xcyber") and fileCheck("/sys/class/video/blackout_policy")))
+ BoxInfo.setItem("DisplaySetup", MODEL not in ("dreamone",))
+ BoxInfo.setItem("DM9X0", MODEL in ("dm900", "dm920"))
+ 
+diff --git a/lib/python/Components/UsageConfig.py b/lib/python/Components/UsageConfig.py
+index 0a9c374ff1..72e64b704c 100644
+--- a/lib/python/Components/UsageConfig.py
++++ b/lib/python/Components/UsageConfig.py
+@@ -1410,15 +1410,23 @@ def InitUsageConfig():
+ 	config.misc.erase_flags.addNotifier(updateEraseFlags, immediate_feedback=False)
+ 
+ 	if BoxInfo.getItem("ZapMode"):
++		zapModePath = BoxInfo.getItem("ZapMode")
++		amlBlackout = zapModePath.endswith("/blackout_policy")  # 0 keeps, 1 blanks the last picture
++
+ 		def setZapmode(el):
+-			fileWriteLine(BoxInfo.getItem("ZapMode"), el.value, source=MODULE_NAME)
++			value = ("0" if el.value.startswith("hold") else "1") if amlBlackout else el.value
++			fileWriteLine(zapModePath, value, source=MODULE_NAME)
+ 
+-		config.misc.zapmode = ConfigSelection(default="mute", choices=[
++		zapModes = [
+ 			("mute", _("Black screen")),
+-			("hold", _("Hold screen")),
+-			("mutetilllock", _("Black screen till locked")),
+-			("holdtilllock", _("Hold till locked"))
+-		])
++			("hold", _("Hold screen"))
++		]
++		if not amlBlackout:
++			zapModes += [
++				("mutetilllock", _("Black screen till locked")),
++				("holdtilllock", _("Hold till locked"))
++			]
++		config.misc.zapmode = ConfigSelection(default="hold" if amlBlackout else "mute", choices=zapModes)
+ 		config.misc.zapmode.addNotifier(setZapmode, immediate_feedback=False)
+ 
+ 	config.usage.historymode = ConfigSelection(default="1", choices=[

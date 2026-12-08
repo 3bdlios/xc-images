@@ -1,0 +1,36 @@
+a11d109d4 2026-12-06 [StreamServer] Allow loopback upstreams with streaming authentication
+9f5417e40 2026-12-06 [InputDevice] Persist confirmed remote control type immediately
+566a4640e 2026-12-06 [InputDevice] Add support for newer Vu+ remote controls
+38bb254f2 2026-12-06 [CI] Restore legacy CA device mapping for DM7080
+0b30ac518 2026-12-04 [FileCommander] Fix crash when viewing ZIP archives with legacy filenames
+88d861250 2026-12-04 [ISO639] Add qaa language code for original language
+60188e53f 2026-12-04 [HdmiCec] Respect System Audio Mode when forwarding volume keys
+99a13d866 2026-12-04 [QuadPip] Restore normal decoder mode on Enigma2 shutdown
+97dacd5ba 2026-12-04 [WizardInstall] Prevent crash when default satellite channel list is missing
+fc8c59edb 2026-12-04 [ButtonSetup] Fix YouTube TV hotkey crash with Chromium2
+67b40591b 2026-12-04 [pmtparse] Prevent BSSD registration from overriding detected audio codecs
+37b264aeb 2026-12-04 [FileList, LocationBox] Make new autofs shares available without reboot
+742e2b008 2026-12-04 [QuadPip] Fix black video windows when Fast Channel Change is enabled
+75a1e281c 2026-12-04 [Teletext] Correct trademark, euro and per mille signs in Latin G2
+916f12295 2026-12-04 [eSubtitleWidget] Keep text outlines inside the repaint and clear region
+d35177a19 2026-12-04 [ServiceName/Notifications] Prevent crashes from invalid recording metadata and modal callbacks
+87d03e762 2026-12-04 DeviceManager/MultiBootManager: Prevent crashes from delayed callbacks
+826f61051 2026-12-04 Picon: Prevent crashes when the Picon configuration is incomplete
+71db30571 2026-12-04 [NetworkSetup] Prevent crashes from late Wi-Fi scan callbacks
+b000a9c01 2026-12-04 [Playback] Prevent integer overflows when processing cutlist entries
+c533c97a1 2026-12-04 [DVBDB] Prevent crashes when processing incomplete service filters
+fba8470a5 2026-12-04 [DVB] Release subtitle parsers when stopping playback
+d6192148a 2026-12-04 [MultiBootManager] fix crash on device selection with green key
+333e9dc41 2026-12-04 [DVBDB] Prevent Enigma2 crashes when saving the channel database fails
+e7b19465d 2026-12-04 [ProgrammlistenUpdater] Prevent crashes when storage space is exhausted
+b8ee03449 2026-12-04 [PVR] Prevent crashes when reading recording indexes after storage failure
+5c2b027c5 2026-12-04 [Avahi] Fix Enigma2 crashes caused by pending service resolvers
+7d2ca4907 2026-12-04 [Setup] * Hide panic channel when panic button is disabled
+d28c05235 2026-12-04 ScanSetup: add "Multiple transponders" terrestrial scan type
+e4e5be299 2026-12-04 [UsageConfig] let skins remove the legacy ChannelSelection mode
+60eccb7a5 2026-12-04 [skin]: also load single widget templates from screens
+3753b1c45 2026-12-04 Update keymap.xml
+e9d971efb 2026-12-04 RecordTimer: add optional EPG adjustment and e2MDB duplicate  checks
+c796b0cdd 2026-12-04 [eRamTimeshift] Improve delay recovery and add trace logging
+27d627724 2026-12-03 [Setup] hide the extra settings while SoftCSA is disabled
+b3c1d5bc6 2026-12-03 remove unused import

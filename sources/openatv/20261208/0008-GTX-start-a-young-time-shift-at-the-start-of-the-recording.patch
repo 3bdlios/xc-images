@@ -1,0 +1,70 @@
+From: XC <3bdlios@gmail.com>
+Date: Fri, 4 Dec 2026 03:30:00 +0300
+Subject: [PATCH] GTX: start a young time shift at the start of the recording
+
+Audio plugins that delay the picture (AudioShift) start the time shift,
+wait about 3 s, activate it paused and resume when the requested delay
+has passed since the start. switchToTimeshift plays from one second
+before the end, so the picture delay came out about 2 s short (10 s
+requested, 7.9 s measured). Other boxes report the PTS of the paused
+picture and the plugin corrects it; the GTX paused picture has none.
+
+A recording younger than 8 s is now played from its start (10 s
+requested, 9.9 s measured). A normal pause activates at once, where
+start and end are the same, and a longer time shift is unchanged.
+
+Upstream-Status: Pending
+---
+diff --git a/lib/service/servicedvb.cpp b/lib/service/servicedvb.cpp
+--- a/lib/service/servicedvb.cpp
++++ b/lib/service/servicedvb.cpp
+@@ -3822,6 +3822,13 @@
+ 
+ 	if (m_timeshift_enabled)
+ 		return -1;
++#ifdef GTX_DVB_AV
++	{
++		struct timespec ts;
++		clock_gettime(CLOCK_MONOTONIC, &ts);
++		m_timeshift_start_ms = ts.tv_sec * 1000LL + ts.tv_nsec / 1000000;
++	}
++#endif
+ 	_timeshiftServiceData.clear();
+ 
+ 	/* start recording with the data demux. */
+@@ -4499,6 +4506,22 @@
+ 	eServiceReferenceDVB r = (eServiceReferenceDVB&)m_reference;
+ 	r.path = m_timeshift_file;
+ 
++#ifdef GTX_DVB_AV
++	/* A time shift activated a few seconds after it started (audio plugins
++	 * delaying the picture: start, wait, pause for the rest) expects the
++	 * picture from the start of the recording; one second before the end
++	 * shortens the delay by the wait. The GTX paused picture has no PTS for
++	 * the plugin to correct it, so start such a young recording at its start. */
++	struct timespec ts;
++	clock_gettime(CLOCK_MONOTONIC, &ts);
++	long long age = ts.tv_sec * 1000LL + ts.tv_nsec / 1000000 - m_timeshift_start_ms;
++	if (age >= 0 && age < 8000)
++	{
++		eDebug("[eDVBServicePlay] switchToTimeshift: recording is %lld ms old, play it from the start", age);
++		m_cue->seekTo(0, 0);
++	}
++	else
++#endif
+ 	m_cue->seekTo(0, -90000);
+ 
+ 	ePtr<iTsSource> source = createTsSource(r);
+diff --git a/lib/service/servicedvb.h b/lib/service/servicedvb.h
+--- a/lib/service/servicedvb.h
++++ b/lib/service/servicedvb.h
+@@ -274,6 +274,9 @@
+ 	bool m_is_pvr;
+ 	pts_t m_pause_position;
+ 	int m_is_paused, m_timeshift_enabled, m_timeshift_active, m_timeshift_changed, m_save_timeshift;
++#ifdef GTX_DVB_AV
++	long long m_timeshift_start_ms; /* CLOCK_MONOTONIC of startTimeshift */
++#endif
+ 	int m_first_program_info;
+ 
+ 	std::string m_timeshift_file, m_timeshift_file_next;

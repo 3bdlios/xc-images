@@ -1,0 +1,700 @@
+{
+  "version": "8.0.1",
+  "package_revision": "xc6",
+  "release_date": "2026-12-08",
+  "upstream": "https://github.com/openatv/enigma2",
+  "upstream_revision": "a11d109d4aecd20e4da7a0f300777781c812e42f",
+  "library_source": "https://github.com/oe-mirrors/libdvbcsa",
+  "library_revision": "6c459854e7",
+  "changes": [
+    "36 upstream Enigma2 changes",
+    "Preserve XC device patches",
+    "Optional EPG export failure no longer aborts timeshift",
+    "Require libdvbcsa (provided by libdvbcsa1) for SoftCSA"
+  ],
+  "validation": [
+    "BitBake enigma2 and libdvbcsa succeeded",
+    "Archive SHA256 verified",
+    "Installed xc6 on X-CYBER",
+    "User confirmed timeshift hotfix",
+    "libdvbcsa loaded and software CSA enabled on test receiver before separate dmxcsa test"
+  ],
+  "limitations": [
+    "No blanket verification of every plugin or encrypted service",
+    "dmxcsa experiment is not included in this feed update"
+  ],
+  "packages": [
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-th",
+      "file": "enigma2-locale-th_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-th_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "4c58c8126122944eb99780ce2581f1bae8af1f58beaf6d5fa570f62712d2f28c"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-nb",
+      "file": "enigma2-locale-nb_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-nb_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "db4af764299a6fcab79cb452d1203e922d9b3588af1d46ee0c5a2df10c3a2430"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-hr",
+      "file": "enigma2-locale-hr_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-hr_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "5b0957040858a6a431785a0ad20db1f0460e0f5f2cce6be8ee18e8980d31a3a0"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-po",
+      "file": "enigma2-po_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-po_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "af893860033c6113f385f8f40144f358ab4d55f8d9006839a7435897d436839c"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-sl",
+      "file": "enigma2-locale-sl_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-sl_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "44b18bb92066645de150b8cfe38e22de5013ae879885bac4dcbb15ef4dc8b962"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-es",
+      "file": "enigma2-locale-es_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-es_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "b3838db3bcd43a63060cfc10229af5516268c2b97c4a6f27994efea3f84854b8"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-nl",
+      "file": "enigma2-locale-nl_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-nl_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "403537d793829aec9f6abbb2d60f6d4003184b74cad45dc028d5675370d74acb"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-fastscan",
+      "file": "enigma2-plugin-systemplugins-fastscan_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-fastscan_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "cdeb97458b1a39548121fefebedd7c71c93b085173857bf2d3d601ac5bb29cb9"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-videoenhancement",
+      "file": "enigma2-plugin-systemplugins-videoenhancement_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-videoenhancement_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "e6e47b84492b54db262c19b51de3e4f3bd1b51868ad7900aa56a73d2330f9f10"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-it",
+      "file": "enigma2-locale-it_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-it_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "404c6d92220e4f06a75ce0d23bff474b49c2d884bb428838e9107100f7763f3a"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-is",
+      "file": "enigma2-locale-is_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-is_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "b53c96e67ba083d401fc21b27fe33faa98fb9accbc752ddaaf1e2b5b8db19cc2"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-dvdplayer",
+      "file": "enigma2-plugin-extensions-dvdplayer_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-dvdplayer_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "b140209817f951b6c030d2a635ca33cf169271d281b6353d4a6c611099919ac2"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-fa",
+      "file": "enigma2-locale-fa_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-fa_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "e23b77f885494cf3421b9b9a35e9a8b3783a13a4a810a6987f6a7cfb62a3b032"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-font-wqy-microhei",
+      "file": "enigma2-plugin-font-wqy-microhei_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-font-wqy-microhei_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "aeb0236dfd8bd83c2a7378dddf02459bd3dca5917a0fbfb214054d02d756b83c"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-diseqctester",
+      "file": "enigma2-plugin-systemplugins-diseqctester_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-diseqctester_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "d3623dc63e64a825d18c83e527925741998ce3b0d9fd4631cfd14b5e334bc5b6"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-dvdburn",
+      "file": "enigma2-plugin-extensions-dvdburn_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-dvdburn_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "4c65ae2489fa5b0cb35f2f0c6b3bf69c13dacdc6be807e705801d1ceaba26190"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-sq",
+      "file": "enigma2-locale-sq_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-sq_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "f33bcc813664d36ba31580a5a8bcc12ba8dc285560a33ba679514a53b147d24e"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-ro",
+      "file": "enigma2-locale-ro_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-ro_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "55d5b6be274df3b26579cd89cd059a31c098b072760eff876fba4a60732840aa"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-pictureplayer",
+      "file": "enigma2-plugin-extensions-pictureplayer_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-pictureplayer_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "d465d5c04563634389e4ef58dfe416bac8a95f98203122c65f9b3d1bb1c5c68d"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-et",
+      "file": "enigma2-locale-et_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-et_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "0493f6a799618b2078b7e025740de9f70f26254b23d9bea21dd3a5cf67a0e871"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-fonts",
+      "file": "enigma2-fonts_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-fonts_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "774a3c5abceb294da72a4e89a8ed87eab08708f7c55de547660a7a3ee39dc89b"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-da",
+      "file": "enigma2-locale-da_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-da_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "9d2e2cc50b0a940f0b2eb9433328b4bfcc9787af607b7ec4eac3db3675ecebac"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-lcnscanner",
+      "file": "enigma2-plugin-systemplugins-lcnscanner_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-lcnscanner_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "7a587e8486b6d90a9b3567f6ab9c0de586423e44e52d12e13a8a6769ab0d1377"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-fastchannelchange",
+      "file": "enigma2-plugin-systemplugins-fastchannelchange_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-fastchannelchange_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "4530c945ea584e65cc21659baf2ec45e41524720749ac326ffe8e47b29d94d41"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-cutlisteditor",
+      "file": "enigma2-plugin-extensions-cutlisteditor_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-cutlisteditor_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "9654b9bcf129824cb3e4ca63b5238dfce4156edebc31e5cc8081041fca5901d8"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-positionersetup",
+      "file": "enigma2-plugin-systemplugins-positionersetup_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-positionersetup_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "2cf7497ded218da7acbbf00779c5ba13577fbeda2ee01574bdabdb0871579969"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-ru",
+      "file": "enigma2-locale-ru_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-ru_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "4d3798652214d7e5654702e879aef7fabedb714062712ce7985cbae08d6f4008"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-programmlistenupdater",
+      "file": "enigma2-plugin-extensions-programmlistenupdater_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-programmlistenupdater_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "abc34f69f90f8e3a3a31de93926a190520bf11f1ae3a135d9ccd5cff6b340208"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-cs",
+      "file": "enigma2-locale-cs_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-cs_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "6610f69cebfdcbf93f3a6a1e865345fb0825455f54a3ada6e07a4926c80c660f"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-uk",
+      "file": "enigma2-locale-uk_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-uk_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "f3e08444201bb2c0dedecf31a0bd0d428ebc8dacae9c02bcfe52baa1a9756e5d"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-filecommander",
+      "file": "enigma2-plugin-extensions-filecommander_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-filecommander_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "30ddc543ae25dd9ff5d69f8a7f2e15fc753dc90dae6a15a6e4a45ce0bc850d68"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-cablescan",
+      "file": "enigma2-plugin-systemplugins-cablescan_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-cablescan_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "7decd98582368d3d9ade7757a5b3885ee74011254e14e4e7a8c47dad6fba1897"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-en",
+      "file": "enigma2-locale-en_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-en_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "4f6507d193f843be0c16e8c8178a226a8724fa89d5acabb2e24044bab12e08d9"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-ta",
+      "file": "enigma2-locale-ta_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-ta_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "473143767dfb998abd6481306071c283337257418798758e6128c73fcb7fde31"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-lv",
+      "file": "enigma2-locale-lv_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-lv_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "b0ddf4d836f3fb627b7cd12f2b29492ce8b94f2f9649aa54eeefdf679872827e"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-satelliteequipmentcontrol",
+      "file": "enigma2-plugin-systemplugins-satelliteequipmentcontrol_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-satelliteequipmentcontrol_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "d6fcbee1179d4fa8163ab05da151619445ca00779a1371705f8d7ec7fb240c1a"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-vps",
+      "file": "enigma2-plugin-systemplugins-vps_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-vps_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "e64b066b49df6652e22d8bb9174a1b0da2244ef2da05c08d29408a24b466b380"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-commoninterfaceassignment",
+      "file": "enigma2-plugin-systemplugins-commoninterfaceassignment_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-commoninterfaceassignment_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "70304f2d85e57c154e81bb0dd17eb5d454ae081d20e90dbff22c5c97ffe71392"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-ca",
+      "file": "enigma2-locale-ca_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-ca_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "15767dbf542f4e65309af857e701cad7ab854e36bc305311ff53c5d2f543b6b2"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-hotplug",
+      "file": "enigma2-plugin-systemplugins-hotplug_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-hotplug_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "f64070770b80feb258d39527c5cb317328b2e40ccd9f92428c00b36ecbd943ba"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-satfinder",
+      "file": "enigma2-plugin-systemplugins-satfinder_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-satfinder_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "661bb275ffbf5d50aeeef7abaef6fad3f88798385f31f5cf1ba052281e61053f"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-sv",
+      "file": "enigma2-locale-sv_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-sv_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "e526683947a67691b881b5adb95d88c0ff0914e057c4c808e9b96c958173abcb"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-lt",
+      "file": "enigma2-locale-lt_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-lt_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "26d3ecf72b132f7b87e9c2418c20a3f57d30acf140df99e675c56ec030b136d9"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-ytdlpwrapper",
+      "file": "enigma2-plugin-extensions-ytdlpwrapper_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-ytdlpwrapper_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "273c8366a795c309c68efde57d4fce75092652af26e76ff3582f50e32d26a714"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-socketmmi",
+      "file": "enigma2-plugin-extensions-socketmmi_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-socketmmi_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "b30f0c3053e9774b6f64ff45147863c004c6c2a42662c0bf7ea3dbed14274ddb"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-nn",
+      "file": "enigma2-locale-nn_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-nn_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "357d8d08561863fefc4425c33ffe5f5d87ffe4807525c6898e806d7a11a5765c"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2",
+      "file": "enigma2_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "85da3cc8b6078dfae1295ed1a6585f23d8ce2c08afb2806dd18cef8f00610593"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-quadpip",
+      "file": "enigma2-plugin-extensions-quadpip_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-quadpip_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "9dbe26f44937d652c84f7c8d9db45daf43fdcca490a8bcbdb9b61ed7fabaefc7"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-pt-br",
+      "file": "enigma2-locale-pt-br_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-pt-br_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "b495960d2bbf6545c41a85b6b06babf00080f6bf7bd76b646d665651ef177ed8"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-pt",
+      "file": "enigma2-locale-pt_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-pt_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "204d9eac6d1e77b5cb4f0a53723e2d697b27e6ed4db86ba8073b0a3403ae30c1"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-en-gb",
+      "file": "enigma2-locale-en-gb_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-en-gb_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "be3ec01c6c647c2d8b7caf720279fa69bee75a3c231ea2bc2b39894649ca4abb"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-sr",
+      "file": "enigma2-locale-sr_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-sr_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "5c7cbf2dc2cd54c1a64965590742712f1146aace012b79bbab23135752feda5e"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-tuxboxplugins",
+      "file": "enigma2-plugin-extensions-tuxboxplugins_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-tuxboxplugins_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "46fea304bc023755d049dca620a30822fe97ac3d09da51e288684f5bf288144e"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-videoclippingsetup",
+      "file": "enigma2-plugin-systemplugins-videoclippingsetup_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-videoclippingsetup_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "baa318121bd0ef665df1add5d2818eb38d8edbb769d37d9fb3ece29661ea6cdb"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-fr",
+      "file": "enigma2-locale-fr_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-fr_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "3641e31ab1ade0dbbc6481b4232b9e61c15fc648df7e93957072df3a6d776e28"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-atilehd",
+      "file": "enigma2-plugin-extensions-atilehd_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-atilehd_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "4b4b5d4ac8e7948a39f44b1489de6155eacc287976c91eb01a37cb22fef3b39b"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-id",
+      "file": "enigma2-locale-id_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-id_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "5085ea666a901de481c2397f6d1fb88e8ead764991bc82f8c90f417df21bbcbd"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-pl",
+      "file": "enigma2-locale-pl_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-pl_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "dafc8e142cbc6c4d78c2911dc9f88792cbd97cd1027ed2f0286cc6824ec4523f"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-ytdlwrapper",
+      "file": "enigma2-plugin-extensions-ytdlwrapper_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-ytdlwrapper_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "94635c5b01147ae0807a53de77261124241f85a6a89f75c3add8e505f5b8664d"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-sk",
+      "file": "enigma2-locale-sk_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-sk_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "1fd293aa646e0d8bd7591be13c1cfd5e139c6892f246a094b1ce06bd8bb7f67e"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-fi",
+      "file": "enigma2-locale-fi_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-fi_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "e3a9cf957f206f54230dc561d560ee3162227bebd6cd849a0a3f2aeff5d89ba1"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-tr",
+      "file": "enigma2-locale-tr_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-tr_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "3dda2099b62fb7b6f808277cda3ac3d2c0e81b5a026c146b68ab720800341a78"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-bg",
+      "file": "enigma2-locale-bg_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-bg_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "a4cb60fd70f85dbe53abc0fdc5b366998f58ad535ea0abf63742333f03009713"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-fy",
+      "file": "enigma2-locale-fy_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-fy_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "4d00a321ca260cf83861a468e98f6ca293f0896a5d55de47ad7a80c8e0d6100e"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-he",
+      "file": "enigma2-locale-he_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-he_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "8c1f40ccc3c7ffbd7a0111dcb826cf3ab3245fcce848ee432fa5068b0c7ff001"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-streamlinkwrapper",
+      "file": "enigma2-plugin-extensions-streamlinkwrapper_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-streamlinkwrapper_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "52cda64c38f50fad579f97310e80574e1c67f263d07e6d5007469841a8af7dfd"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-mediascanner",
+      "file": "enigma2-plugin-extensions-mediascanner_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-mediascanner_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "20766dba038a9c22d86b326659733aa59317c31cf67cbc66117ab3fd17a410ec"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-vi",
+      "file": "enigma2-locale-vi_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-vi_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "48afefbb5751454a5ea10730f1274c6b5d06726648229696190645a2a604562c"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-zh-cn",
+      "file": "enigma2-locale-zh-cn_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-zh-cn_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "34fba740b2573613e5770217eb4f267809e4633e0ffaef7e8b65418dbba22a1e"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-ku",
+      "file": "enigma2-locale-ku_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-ku_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "63d230e3cb23ed531fe84a036387b34f871e9122b0ff91e9201090510fe39119"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-defaultservicesscanner",
+      "file": "enigma2-plugin-systemplugins-defaultservicesscanner_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-defaultservicesscanner_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "bea2b75e72dca46d7278f6dacfbe9a68f5564d4ef6b8ae82aac935040bcfb9e3"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-extensions-mediaplayer",
+      "file": "enigma2-plugin-extensions-mediaplayer_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-extensions-mediaplayer_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "b2e4eec7d489b1a7a95fb5d49f8700c0d5b78ade43b40ed571fe248d10dcc9cf"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-ar",
+      "file": "enigma2-locale-ar_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-ar_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "847dc26ee8ef8fa33a52f75d774b33ab7b9c229d1cfd028468606ac463457266"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-el",
+      "file": "enigma2-locale-el_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-el_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "e2ea503658a1aa3fdcb2b15a6c5f9a7c89108d77d240888ed858385d615a5ca8"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-videotune",
+      "file": "enigma2-plugin-systemplugins-videotune_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-videotune_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "988a1f23e21da9a5bb855972620675de5782dd98a515391fe270cd0288aeddec"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-amlfrq",
+      "file": "enigma2-plugin-systemplugins-amlfrq_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-amlfrq_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "b42001688467d238b70ec1fe458520e2a6969ed0dd92ce856ea8b0ba2c924ca0"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-en-au",
+      "file": "enigma2-locale-en-au_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-en-au_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "b016cb52d8289909954ff858d0f2fef609969414484ae2fe63f7beebbea8546e"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-zh-hk",
+      "file": "enigma2-locale-zh-hk_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-zh-hk_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "768cbadb58fb19de9efa74c01363fb88573dc52409ab930094a7297fdf09f652"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-de",
+      "file": "enigma2-locale-de_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-de_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "8931e9fe957eee8c27a68513beb003878a1b2a67a5d99bd2acf57eb66b78a689"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-plugin-systemplugins-icetv",
+      "file": "enigma2-plugin-systemplugins-icetv_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-plugin-systemplugins-icetv_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "f8defc54a8b6dcca2cf3cda2449d0082b15c21c80516a10b50a4ee11aca436c9"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-locale-hu",
+      "file": "enigma2-locale-hu_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-locale-hu_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "a2ce5440dac831b637afcd6bc687134e0b7ce483d10ab0f0b0b81c68c0b8ff5b"
+    },
+    {
+      "arch": "xcyber",
+      "package": "enigma2-dev",
+      "file": "enigma2-dev_8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6_xcyber.ipk",
+      "old_file": "enigma2-dev_8.0.1+git36339+adf5f470+adf5f47734-r1.xc4_xcyber.ipk",
+      "version": "8.0.1+git36375+a11d1090+a11d109d4a-r1.xc6",
+      "sha256": "1c52b64e8aaae28e54a19f804dabcb94a2573a569aa5f996a090d9ca5e896cb4"
+    },
+    {
+      "arch": "aarch64",
+      "package": "enigma2-plugin-skins-metrix-atv-weather-icons",
+      "file": "enigma2-plugin-skins-metrix-atv-weather-icons_8.0.1+git3023+6d059200+6d05920ce2-r1_aarch64.ipk",
+      "old_file": "enigma2-plugin-skins-metrix-atv-weather-icons_8.0.1+git3020+2c38cb50+2c38cb5907-r1_aarch64.ipk",
+      "version": "8.0.1+git3023+6d059200+6d05920ce2-r1",
+      "sha256": "86caa577f35347f1a7b40c46d0e5c1966c0cd59eb0fad1cd20a9d3cf8f8a4ac0"
+    },
+    {
+      "arch": "aarch64",
+      "package": "enigma2-plugin-skins-metrix-atv",
+      "file": "enigma2-plugin-skins-metrix-atv_8.0.1+git3023+6d059200+6d05920ce2-r1_aarch64.ipk",
+      "old_file": "enigma2-plugin-skins-metrix-atv_8.0.1+git3020+2c38cb50+2c38cb5907-r1_aarch64.ipk",
+      "version": "8.0.1+git3023+6d059200+6d05920ce2-r1",
+      "sha256": "7d83098181242c379d0d04a2ceee8708c15cd8df742d2a19ea5a29e5db057af4"
+    }
+  ]
+}

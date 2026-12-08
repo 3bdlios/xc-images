@@ -1,0 +1,154 @@
+From: XC <3bdlios@gmail.com>
+Date: Fri, 4 Dec 2026 01:35:00 +0300
+Subject: [PATCH] GTX: audio plugins keep the PCR and the descrambling of the TV audio
+
+Audio plugins (IPAudioPro, UltraAudio, ...) stop the TV sound with
+setTarget(1000, noaudio) or setQpipMode(.., false).
+
+- The GTX picture runs on the PCR clock (kernel tsync PCR master):
+  stopping the audio no longer removes the PCR, so the picture does not
+  freeze while the plugin plays.
+- The GTX descrambler loses the audio PID when the audio is removed and
+  restored: on a scrambled service the CA service is registered with the
+  softcam again when the audio comes back, so the TV sound returns.
+- Leaving the time shift (Stop, or Reset Audio of IPAudioPro) frees the
+  time shift CA service, which releases the GTX descrambler route of the
+  live demux too: the live service is registered again on switchToLive,
+  so the picture does not stay frozen on scrambled channels.
+
+Upstream-Status: Pending
+---
+diff --git a/lib/dvb/pmt.cpp b/lib/dvb/pmt.cpp
+--- a/lib/dvb/pmt.cpp	2026-12-04 03:30:54.795919892 +0300
++++ b/lib/dvb/pmt.cpp	2026-12-04 03:30:54.771920343 +0300
+@@ -202,6 +202,32 @@
+ 	eDVBCAHandler::getInstance()->registerService(reference, adapterid, demuxes, (int)m_service_type, m_ca_servicePtr);
+ }
+ 
++#ifdef GTX_DVB_AV
++/* The GTX descrambler loses the audio PID when an audio plugin removed and
++ * restored the TV audio: the softcam sets all PIDs again on a new start. */
++void eDVBServicePMTHandler::reregisterCAService()
++{
++	if (!m_ca_servicePtr || !m_demux)
++		return;
++	int demuxes[2] = {0, 0};
++	uint8_t demuxid;
++	uint8_t adapterid;
++	m_demux->getCADemuxID(demuxid);
++	m_demux->getCAAdapterID(adapterid);
++	demuxes[0] = demuxid;
++	demuxes[1] = m_decode_demux_num != 0xFF ? m_decode_demux_num : demuxes[0];
++	ePtr<eTable<ProgramMapSection> > ptr;
++	m_PMT.getCurrent(ptr);
++	const eServiceReferenceDVB reference = eServiceReferenceDVB(m_reference.toReferenceString());
++	eDVBCAHandler::getInstance()->unregisterService(reference, adapterid, demuxes, (int)m_service_type, ptr);
++	m_ca_servicePtr = 0;
++	registerCAService();
++	if (m_ca_servicePtr && ptr)
++		eDVBCAHandler::getInstance()->handlePMT(reference, ptr);
++	eDebug("[eDVBServicePMTHandler] CA service registered again");
++}
++#endif
++
+ int eDVBServicePMTHandler::retryProgramInfo()
+ {
+ 	if (!m_demux || m_pmt_ready)
+diff --git a/lib/dvb/pmt.h b/lib/dvb/pmt.h
+--- a/lib/dvb/pmt.h	2026-12-04 03:30:54.795919892 +0300
++++ b/lib/dvb/pmt.h	2026-12-04 03:30:54.767920417 +0300
+@@ -120,6 +120,10 @@
+ 	bool m_ca_disabled;
+ 	static int m_debug;
+ public:
++#ifdef GTX_DVB_AV
++	/* register the service with the CA handler again (softcam: stop and start) */
++	void reregisterCAService();
++#endif
+ 	eDVBServicePMTHandler();
+ 	~eDVBServicePMTHandler();
+ #endif
+diff --git a/lib/service/servicedvb.cpp b/lib/service/servicedvb.cpp
+--- a/lib/service/servicedvb.cpp	2026-12-04 03:30:54.799919818 +0300
++++ b/lib/service/servicedvb.cpp	2026-12-04 03:30:54.771920343 +0300
+@@ -2385,7 +2385,11 @@
+ 			if (m_decoder && !m_noaudio)
+ 			{
+ 				m_noaudio = true;
++#ifndef GTX_DVB_AV
++				/* the GTX picture runs on the PCR clock (kernel tsync PCR master):
++				 * an audio plugin stopping the TV sound must leave the PCR */
+ 				m_decoder->setSyncPCR(-1);
++#endif
+ 				m_decoder->setAudioPID(-1, -1);
+ 				m_decoder->set();
+ 				return 0;
+@@ -2397,6 +2401,9 @@
+ 			{
+ 				m_noaudio = false;
+ 				updateDecoder(m_noaudio);
++#ifdef GTX_DVB_AV
++				reregisterScrambledAudio();
++#endif
+ 				return 0;
+ 			}
+ 		}
+@@ -4411,6 +4418,11 @@
+ 	{
+ 		updateDecoder(true);
+ 	}
++#ifdef GTX_DVB_AV
++	/* Freeing the time shift CA service released the GTX descrambler route of
++	 * the live demux as well: register the live service again. */
++	reregisterScrambledAudio();
++#endif
+ }
+ 
+ void eDVBServicePlay::resetTimeshift(int start)
+@@ -5351,8 +5363,22 @@
+ 	return retval;
+ }
+ 
++#ifdef GTX_DVB_AV
++/* a scrambled service whose TV audio an audio plugin restored */
++void eDVBServicePlay::reregisterScrambledAudio()
++{
++	eDVBServicePMTHandler::program program;
++	if (m_is_pvr || m_timeshift_active || m_service_handler.getProgramInfo(program) || program.caids.empty())
++		return;
++	m_service_handler.reregisterCAService();
++}
++#endif
++
+ void eDVBServicePlay::setQpipMode(bool value, bool audio)
+ {
++#ifdef GTX_DVB_AV
++	const bool audioBack = audio && m_noaudio;
++#endif
+ 	m_noaudio = !audio;
+ 
+ 	if(m_decoder)
+@@ -5367,6 +5393,10 @@
+ 
+ 	if (m_soft_decoder)
+ 		m_soft_decoder->setNoAudio(m_noaudio, m_current_audio_pid);
++#ifdef GTX_DVB_AV
++	if (audioBack)
++		reregisterScrambledAudio();
++#endif
+ }
+ 
+ // ==================== Software Descrambling ====================
+diff --git a/lib/service/servicedvb.h b/lib/service/servicedvb.h
+--- a/lib/service/servicedvb.h	2026-12-04 03:30:54.795919892 +0300
++++ b/lib/service/servicedvb.h	2026-12-04 03:30:54.775920268 +0300
+@@ -227,6 +227,9 @@
+ 	RESULT stream(ePtr<iStreamableService>& ptr);
+ 	ePtr<iStreamData> getStreamingData();
+ 	void setQpipMode(bool value, bool audio);
++#ifdef GTX_DVB_AV
++	void reregisterScrambledAudio();
++#endif
+ 
+ protected:
+ 	friend class eServiceFactoryDVB;

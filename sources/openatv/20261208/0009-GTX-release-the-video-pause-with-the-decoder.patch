@@ -1,0 +1,24 @@
+From: XC <3bdlios@gmail.com>
+Date: Fri, 4 Dec 2026 05:50:00 +0300
+Subject: [PATCH] GTX: release the video pause with the decoder
+
+A decoder deleted while paused (a switch to live from a paused time
+shift) left the video layer paused for the next decoder.
+
+Upstream-Status: Pending
+---
+diff --git a/lib/dvb/decoder.cpp b/lib/dvb/decoder.cpp
+--- a/lib/dvb/decoder.cpp
++++ b/lib/dvb/decoder.cpp
+@@ -1039,6 +1039,11 @@
+ 	if (m_sysfs_poll_timer)
+ 		m_sysfs_poll_timer->stop();
+ #endif
++#ifdef GTX_DVB_AV
++	/* a decoder released in pause (a switch to live from a paused time shift)
++	 * must not leave the video layer paused for the next one */
++	setFramePaused(false);
++#endif
+ #if defined(DREAMNEXTGEN) || defined(GTX_DVB_AV)
+ 	delete m_sw_demux;
+ 	m_sw_demux = nullptr;

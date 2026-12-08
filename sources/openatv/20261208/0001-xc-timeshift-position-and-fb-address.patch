@@ -1,0 +1,92 @@
+XC fixes for the X-CYBER (4 GB RAM) on the gtxcombo build:
+- framebuffer physical address unsigned: above 2 GB it turned negative and GE2D
+  page copies fell back to an 8 MB memcpy per frame
+- frame input position: keep the last valid position while the decoder clock
+  reads 0, report no position before any frame instead of position 0
+
+Upstream-Status: Pending
+
+diff --git a/lib/dvb/decoder.cpp b/lib/dvb/decoder.cpp
+index cbfc67e8a..124bbb711 100644
+--- a/lib/dvb/decoder.cpp
++++ b/lib/dvb/decoder.cpp
+@@ -1005,8 +1005,8 @@ int eDVBVideo::setFastForward(int skip)
+ int eDVBVideo::getPTS(pts_t &now)
+ {
+ #ifdef GTX_DVB_AV
+-	if (m_sw_demux && m_dev == 0 && m_fd < 0)
+-		return m_sw_demux->getFrameInputPTS(now);
++	if (m_dev == 0 && m_fd < 0)
++		return m_sw_demux ? m_sw_demux->getFrameInputPTS(now) : -1;
+ #endif
+ 	if (m_fd >= 0)
+ 	{
+diff --git a/lib/dvb/videoswdemux.cpp b/lib/dvb/videoswdemux.cpp
+index 5276b959e..d2adb8060 100644
+--- a/lib/dvb/videoswdemux.cpp
++++ b/lib/dvb/videoswdemux.cpp
+@@ -73,6 +73,10 @@ static bool setFrameCommand(int fd, uint32_t command, uint32_t value)
+ 
+ int eDVBVideoSwDemux::start(int pid, Codec codec, int pcr_pid)
+ {
++#ifdef GTX_DVB_AV
++	if (pid != m_pid)
++		m_last_input_pts = -1;
++#endif
+ 	stop();
+ #ifdef GTX_DVB_AV
+ 	if (m_native_frame)
+@@ -174,14 +178,22 @@ void eDVBVideoSwDemux::flushFrameInput()
+ int eDVBVideoSwDemux::getFrameInputPTS(pts_t &now) const
+ {
+ 	const int64_t submitted = m_submitted_pts.load();
+-	if (submitted < 0)
+-		return -1;
+-	const int64_t shown = eAVSyncCore::getInstance()->readPtsVideo();
+-	if (shown < 0)
+-		return -1;
++	const int64_t shown = submitted < 0 ? -1 : eAVSyncCore::getInstance()->readPtsVideo();
++	if (submitted < 0 || shown <= 0)
++	{
++		/* The decoder clock reads 0 while the decoder restarts (timeshift switch,
++		 * pause, seek). Report the last position instead of 0, which the timeshift
++		 * position, seek bar and skips cannot resolve. */
++		const int64_t last = m_last_input_pts.load();
++		if (last < 0)
++			return -1;
++		now = last;
++		return 0;
++	}
+ 	// Restore bit 32 of the displayed MPEG PTS from the same stream's PES.
+ 	const int32_t delta = static_cast<uint32_t>(shown) - static_cast<uint32_t>(submitted);
+ 	now = (submitted + delta) & ((1LL << 33) - 1);
++	m_last_input_pts = now;
+ 	return 0;
+ }
+ #endif
+diff --git a/lib/dvb/videoswdemux.h b/lib/dvb/videoswdemux.h
+index 3a4f5003c..7937e803b 100644
+--- a/lib/dvb/videoswdemux.h
++++ b/lib/dvb/videoswdemux.h
+@@ -71,6 +71,8 @@ private:
+ 	bool m_pip = false;
+ 	bool m_native_frame = false;
+ 	std::atomic<int64_t> m_submitted_pts{-1};
++	/* last position handed out: the decoder clock reads 0 while it restarts */
++	mutable std::atomic<int64_t> m_last_input_pts{-1};
+ #endif
+ 	std::vector<uint8_t> m_partial;
+ 	std::vector<uint8_t> m_pes;
+diff --git a/lib/gdi/fb.h b/lib/gdi/fb.h
+index 6656dd84c..d408a6abd 100644
+--- a/lib/gdi/fb.h
++++ b/lib/gdi/fb.h
+@@ -21,7 +21,7 @@ class fbClass
+ 
+ 	int m_manual_blit;
+ 	int m_number_of_pages;
+-	int m_phys_mem;
++	unsigned long m_phys_mem;
+ #ifdef SWIG
+ 	fbClass(const char *fb=FB_DEV);
+ 	~fbClass();

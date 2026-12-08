@@ -1,0 +1,24 @@
+Subject: [PATCH] Timeshift: keep playback running when optional EPG export fails
+
+Upstream-Status: Pending
+
+--- a/lib/python/Components/Timeshift.py
++++ b/lib/python/Components/Timeshift.py
+@@ -1393,9 +1393,16 @@
+ 					self.timeshiftRegistry.acquire(entry)
+ 					entry.pendingWrites += 1
+ 					entry.sidecarsReady.clear()
+-					deferToThread(self.timeshiftRegistry.writeEvent, entry, eEPGCache.getInstance().saveEventToFile, serviceref, self.pts_curevent_eventid, -1, -1).addBoth(self.timeshiftMetadataWritten, entry)
++					deferToThread(self.timeshiftRegistry.writeEvent, entry, eEPGCache.getInstance().saveEventToFile, serviceref, self.pts_curevent_eventid, -1, -1).addBoth(self.timeshiftEventWritten, entry)
+ 			except Exception as err:
+ 				print(f"[Timeshift] Error: {str(err)}")
++
++	def timeshiftEventWritten(self, result, entry):
++		# EPG event data is optional: a cache miss must not stop the TS buffer.
++		# Keep real .meta write failures fatal in timeshiftMetadataWritten.
++		if isinstance(result, Failure) or (isinstance(result, int) and result != 0):
++			print(f"[Timeshift] Optional EPG event could not be saved: {result}")
++		self.timeshiftMetadataWritten(None, entry)
+ 
+ 	def ptsCopyFilefinished(self, srcfile, destfile):
+ 		# The source remains registry-owned until ordinary retention cleanup.
