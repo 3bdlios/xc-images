@@ -1,0 +1,9 @@
+{
+  "automatic_dependency": true,
+  "enigma2_revision": "xc6.1",
+  "payload_identical_to": "xc6",
+  "dmxcsa": "2.0-preview4-r0.xc1",
+  "kernel": "5.15.196",
+  "receiver_changed": false,
+  "audio_dropout_fix_claimed": false
+}
