@@ -19,5 +19,12 @@
    "name": "openatv-8.0.1-xcyber-20261209-abojojo-r2_multiboot.zip",
    "size": 309499320
   }
+ },
+ "OpenViX 6.9.008": {
+  "openvix-6.9.008-xcyber-20261209_multiboot.zip": {
+   "link": "https://github.com/3bdlios/xc-images/releases/download/openvix-xcyber-20261209/openvix-6.9.008-xcyber-20261209_multiboot.zip",
+   "name": "openvix-6.9.008-xcyber-20261209_multiboot.zip",
+   "size": 228019369
+  }
  }
 }
