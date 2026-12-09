@@ -1,0 +1,12 @@
+{
+  "modified_files": [
+    "usr/lib/enigma.info",
+    "etc/image-version"
+  ],
+  "installer_slot_name": "OpenATV 8.0.1 AboJojo",
+  "displaydistro": "OpenATV AboJojo",
+  "distro_unchanged": "openatv",
+  "enigma_info_checksum_valid": true,
+  "entries": 26657,
+  "receiver_modified": false
+}

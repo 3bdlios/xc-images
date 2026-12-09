@@ -12,5 +12,12 @@
    "name": "openatv-8.0.1-xcyber-20261203_multiboot.zip",
    "size": 198365253
   }
+ },
+ "OpenATV 8.0.1 AboJojo": {
+  "openatv-8.0.1-xcyber-20261209-abojojo-r2_multiboot.zip": {
+   "link": "https://github.com/3bdlios/xc-images/releases/download/openatv-xcyber-20261209-abojojo-r2/openatv-8.0.1-xcyber-20261209-abojojo-r2_multiboot.zip",
+   "name": "openatv-8.0.1-xcyber-20261209-abojojo-r2_multiboot.zip",
+   "size": 309499320
+  }
  }
 }

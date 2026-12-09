@@ -1,0 +1,20 @@
+{
+  "filename": "openatv-8.0.1-xcyber-20261209-abojojo-r2_multiboot.zip",
+  "size": 309499320,
+  "sha256": "186d21a8bc49c7d4048a72b0259ac142cdea5868682dc3d693e49b7a866f029c",
+  "source_sha256": "970ccef47456839faeb28a695b857e91cd5504cec404dd3902e9eefa0698f396",
+  "backup_author": "AboJojo",
+  "distro": "OpenATV",
+  "version": "8.0.1",
+  "format": "XC multiboot ZIP",
+  "privacy_check_errors": [],
+  "skin_tuner_channels_preserved": true,
+  "boot_recovery_payload_removed": true,
+  "kernel_matches_XC_20261203": true,
+  "kernel_in_zip_for_installer_compatibility": true,
+  "receiver_boot_tested": false,
+  "installed_name": "OpenATV 8.0.1 AboJojo",
+  "displaydistro": "OpenATV AboJojo",
+  "enigma_info_checksum_valid": true,
+  "installer_name_tested": true
+}
