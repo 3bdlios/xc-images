@@ -28,10 +28,10 @@
   }
  },
  "HD Satelit 0.8.0 (XC unofficial beta)": {
-  "hdsatelit-0.8.0-xcyber-20261211_multiboot.zip": {
-   "link": "https://github.com/3bdlios/xc-images/releases/download/hdsatelit-xcyber-20261211/hdsatelit-0.8.0-xcyber-20261211_multiboot.zip",
-   "name": "hdsatelit-0.8.0-xcyber-20261211_multiboot.zip",
-   "size": 303432645
+  "hdsatelit-0.8.0-xcyber-20261212_multiboot.zip": {
+   "link": "https://github.com/3bdlios/xc-images/releases/download/hdsatelit-xcyber-20261212/hdsatelit-0.8.0-xcyber-20261212_multiboot.zip",
+   "name": "hdsatelit-0.8.0-xcyber-20261212_multiboot.zip",
+   "size": 303424281
   }
  }
 }
