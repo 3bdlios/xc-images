@@ -14640,3 +14640,22 @@ HomePage: https://www.opena.tv
 License: GPL-2.0-only
 Priority: optional
 
+Package: enigma2-plugin-extensions-obsidian-posters
+Version: 1.1.0-r1.xc1
+Description: Obsidian Posters - film and series posters beside the infobar
+ A poster, year and rating from TMDB a few seconds after a zap, fetched on demand and kept on a
+ USB/HDD drive (never the flash). Needs a free TMDB API key. An Obsidian FHD add-on, installed from
+ Obsidian Apps. Uses the TMDB API but is not endorsed or certified by TMDB.
+Section: extra
+Priority: optional
+Maintainer: blackattack82
+Architecture: all
+Depends: enigma2-plugin-skins-obsidian-fhd (>= 1.8.1)
+Installed-Size: 649
+Homepage: https://github.com/blackattack82
+Source: Obsidian-FHD
+Filename: enigma2-plugin-extensions-obsidian-posters_1.1.0-r1.xc1_all.ipk
+Size: 560474
+MD5Sum: 17fc62548288041fb1330cee98c2554b
+SHA256sum: 4cedc94816748e386727944e9ea2ac7ad516735ce94bda1bff6ce67bb92cd062
+

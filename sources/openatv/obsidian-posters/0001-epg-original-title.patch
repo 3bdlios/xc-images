@@ -1,0 +1,44 @@
+--- a/data.py
++++ b/data.py
+@@ -250,3 +250,21 @@
+ 	def failed(self, now=None):
+ 		self.backoff = min(60, self.backoff * 2 or 1)
+ 		self.pauseUntil = (now or time.time()) + self.backoff * 60
++
++
++def eventTitle(event):
++	"""Use an explicitly labelled original EPG title; otherwise keep the event name."""
++	name = event.getEventName() or ""
++	try:
++		text = event.getExtendedDescription() or ""
++		match = re.search(r"(?:^|[\r\n]|(?<=[.!?]))\s*(?:Tytuł oryginalny|Original title|Titre original|Originaltitel)\s*:\s*([^\r\n]+)", text, re.I)
++		if not match:
++			return name
++		title = match.group(1).strip()
++		if not title or len(title) > 200:
++			return name
++		# Only a dedicated country/year line, never dates mentioned in the plot.
++		year = re.search(r"(?m)^\s*[A-Z]{2}(?:\s*,\s*[A-Z]{2})*\s*,\s*((?:19|20)\d{2})\s*$", text)
++		return title + (" (%s)" % year.group(1) if year and not titleYear(title) else "")
++	except Exception:
++		return name
+--- a/screens.py
++++ b/screens.py
+@@ -538,7 +538,7 @@
+ 				genre = g and g.getLevel1()
+ 			except Exception:
+ 				pass
+-		return event.getEventName() or "", genre, channel
++		return data.eventTitle(event), genre, channel
+ 
+ 	def folder(self):
+ 		path = storage.folder(cfg.drive.value) if cfg.drive.value else None
+@@ -713,7 +713,7 @@
+ 				genre = g and g.getLevel1()
+ 			except Exception:
+ 				pass
+-		return event.getEventName() or "", genre
++		return data.eventTitle(event), genre
+ 
+ 	def peek(self, event=None):
+ 		"""The playing programme has a saved poster that lookup() will show: the same checks, cache only. 'event': the
