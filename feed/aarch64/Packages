@@ -159,22 +159,6 @@ HomePage: https://www.opena.tv
 License: GPL-2.0-only
 Priority: optional
 
-Package: aio-grab
-Version: 2.0+git143+d63b2790+d63b2790eb-r0.xc3
-Depends: libc6 (>= 2.44+git0+34106fee69), libgomp1 (>= 16.2.0), libjpeg62 (>= 3.2.0), libpng16-16 (>= 1.6.59)
-Section: base
-Architecture: aarch64
-Maintainer: PLi team
-MD5Sum: ad375cb932fece4044b14eccfc552f65
-Size: 39308
-Filename: aio-grab_2.0+git143+d63b2790+d63b2790eb-r0.xc3_aarch64.ipk
-Source: aio-grab.bb
-Description: aio-grab version 2.0+git-r0.xc3
-OE: aio-grab
-HomePage: https://www.opena.tv
-License: GPL-2.0-only
-Priority: optional
-
 Package: alsa-conf
 Version: 1.2.16.1-r1
 Provides: alsa-conf-base
@@ -96883,4 +96867,22 @@ OE: zstd
 HomePage: http://www.zstd.net/
 License: BSD-3-Clause OR GPL-2.0-only
 Priority: optional
+
+Package: aio-grab
+Version: 2.0+git143+d63b2790+d63b2790eb-r0.xc4
+Description: aio-grab version 2.0+git-r0.xc4
+ AiO screenshot grabber
+Section: base
+Priority: optional
+Maintainer: PLi team
+License: GPL-2.0-only
+Architecture: aarch64
+OE: aio-grab
+Homepage: https://www.opena.tv
+Depends: libc6 (>= 2.44+git0+34106fee69), libgomp1 (>= 16.2.0), libjpeg62 (>= 3.2.0), libpng16-16 (>= 1.6.59)
+Source: aio-grab.bb
+Filename: aio-grab_2.0+git143+d63b2790+d63b2790eb-r0.xc4_aarch64.ipk
+Size: 37114
+MD5Sum: 4837300b4402a4f88427f79d03846937
+SHA256sum: b65674dfa3aff7d2597e47bec4a536388f9d8c39b4069b8397b8f760aed3957b
 

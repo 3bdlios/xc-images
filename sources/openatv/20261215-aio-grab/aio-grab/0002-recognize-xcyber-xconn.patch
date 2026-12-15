@@ -1,0 +1,12 @@
+--- a/main.c
++++ b/main.c
+@@ -1817,7 +1817,8 @@
+ 			while (fgets(buf, sizeof(buf), file))
+ 			{
+ 				buf[strcspn(buf, "\r\n")] = '\0';
+-				if (strcmp(buf, "gtcombo") == 0 || strcmp(buf, "gtxcombo") == 0)
++				if (strcmp(buf, "gtcombo") == 0 || strcmp(buf, "gtxcombo") == 0 ||
++				    strcasecmp(buf, "xcyber") == 0 || strcasecmp(buf, "xconn") == 0)
+ 				{
+ 					stb_type = GTXCOMBO;
+ 					break;

@@ -1,0 +1,30 @@
+From 009d149b08a85c4b6ceb7f4782badb2f464aedf5 Mon Sep 17 00:00:00 2001
+From: XC <3bdlios@gmail.com>
+Date: Thu, 3 Dec 2026 11:56:24 +0300
+Subject: [PATCH] GTX: capture the video frame at the end of its vsync
+
+amvideocap takes the current frame without holding it, so the decoder may
+refill the buffer during the GE2D copy: two pictures mixed, black blocks.
+Ask for CAP_FLAG_AT_END, which copies the frame from the vsync handler.
+---
+ main.c | 4 ++++
+ 1 file changed, 4 insertions(+)
+
+diff --git a/main.c b/main.c
+index 72ee2f4..602655e 100644
+--- a/main.c
++++ b/main.c
+@@ -4107,9 +4107,13 @@ static void getvideo_gtx(unsigned char *video, int *xres, int *yres)
+ 	size_t bytes = (size_t)w * h * 3;
+ 	/* On this SM1 driver the SET ioctls take values, the GETs take pointers.
+ 	 * GE2D's little-endian S24_RGB buffer is in grab's BGR byte order. */
++	/* CAP_FLAG_AT_END (2): copy the frame at the end of its vsync. At the
++	 * current frame the decoder may refill the buffer during the GE2D copy,
++	 * which mixes two pictures and leaves black blocks. */
+ 	if (ioctl(fd, _IOW('V', 1, int), 0x01000200UL) == 0 &&
+ 	    ioctl(fd, _IOW('V', 2, int), (unsigned long)w) == 0 &&
+ 	    ioctl(fd, _IOW('V', 3, int), (unsigned long)h) == 0 &&
++	    ioctl(fd, _IOW('V', 6, int), 2UL) == 0 &&
+ 	    ioctl(fd, _IOW('V', 5, unsigned long long), 300UL) == 0) {
+ 		ssize_t got;
+ 		do {
